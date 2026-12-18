@@ -1,0 +1,18 @@
+{
+ "url": "https://eth.drpc.org",
+ "request": {
+  "method": "eth_getStorageAt",
+  "params": [
+   "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+   "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc",
+   "0x196b2ed"
+  ],
+  "id": 1,
+  "jsonrpc": "2.0"
+ },
+ "response": {
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": "0x0000000000000000000000006fedf03fc6a7def9725cccc11d9b2326ccc5df2b"
+ }
+}

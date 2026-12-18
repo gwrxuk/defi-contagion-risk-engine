@@ -1,0 +1,196 @@
+{
+ "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf/primaryOracle": {
+  "address": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+  "function": "primaryOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf/backupOracle": {
+  "address": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+  "function": "backupOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a"
+ },
+ "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf/currentOracle": {
+  "address": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+  "function": "currentOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf/isPrimary": {
+  "address": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+  "function": "isPrimary()",
+  "args": [],
+  "output": "bool",
+  "value": true
+ },
+ "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf/isBackup": {
+  "address": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+  "function": "isBackup()",
+  "args": [],
+  "output": "bool",
+  "value": false
+ },
+ "0x8f6419e32c198789931d07910a1be1c75d8d09c1/primaryOracle": {
+  "address": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+  "function": "primaryOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0x8f6419e32c198789931d07910a1be1c75d8d09c1/backupOracle": {
+  "address": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+  "function": "backupOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4"
+ },
+ "0x8f6419e32c198789931d07910a1be1c75d8d09c1/currentOracle": {
+  "address": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+  "function": "currentOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0x8f6419e32c198789931d07910a1be1c75d8d09c1/isPrimary": {
+  "address": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+  "function": "isPrimary()",
+  "args": [],
+  "output": "bool",
+  "value": true
+ },
+ "0x8f6419e32c198789931d07910a1be1c75d8d09c1/isBackup": {
+  "address": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+  "function": "isBackup()",
+  "args": [],
+  "output": "bool",
+  "value": false
+ },
+ "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad/primaryOracle": {
+  "address": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+  "function": "primaryOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad/backupOracle": {
+  "address": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+  "function": "backupOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a"
+ },
+ "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad/currentOracle": {
+  "address": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+  "function": "currentOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad/isPrimary": {
+  "address": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+  "function": "isPrimary()",
+  "args": [],
+  "output": "bool",
+  "value": true
+ },
+ "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad/isBackup": {
+  "address": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+  "function": "isBackup()",
+  "args": [],
+  "output": "bool",
+  "value": false
+ },
+ "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4/primaryOracle": {
+  "address": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+  "function": "primaryOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4/backupOracle": {
+  "address": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+  "function": "backupOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4"
+ },
+ "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4/currentOracle": {
+  "address": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+  "function": "currentOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831"
+ },
+ "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4/isPrimary": {
+  "address": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+  "function": "isPrimary()",
+  "args": [],
+  "output": "bool",
+  "value": true
+ },
+ "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4/isBackup": {
+  "address": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+  "function": "isBackup()",
+  "args": [],
+  "output": "bool",
+  "value": false
+ },
+ "WETH": {
+  "address": "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2",
+  "function": "getAssetInfo(uint8)",
+  "args": [
+   2
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": [
+   2,
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+   1000000000000000000,
+   825000000000000000,
+   880000000000000000,
+   930000000000000000,
+   500000000000000000000000
+  ]
+ },
+ "WBTC": {
+  "address": "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2",
+  "function": "getAssetInfo(uint8)",
+  "args": [
+   1
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": [
+   1,
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+   100000000,
+   800000000000000000,
+   850000000000000000,
+   900000000000000000,
+   1000000000000
+  ]
+ },
+ "wstETH": {
+  "address": "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2",
+  "function": "getAssetInfo(uint8)",
+  "args": [
+   5
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": [
+   5,
+   "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "0xa2699232b341881b1ed85d91592b7c259e029acf",
+   1000000000000000000,
+   820000000000000000,
+   860000000000000000,
+   910000000000000000,
+   75000000000000000000000
+  ]
+ }
+}

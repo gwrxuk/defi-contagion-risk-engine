@@ -1,0 +1,38 @@
+{
+ "url": "https://eth.blockscout.com/api/v2/smart-contracts/0x3ea363b8ce16a26bff70484883587dcf7e53c27d",
+ "name": "WstETHApi3ReaderProxyV1",
+ "abi": [
+  {
+   "inputs": [],
+   "name": "WST_ETH",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "read",
+   "outputs": [
+    {
+     "internalType": "int224",
+     "name": "value",
+     "type": "int224"
+    },
+    {
+     "internalType": "uint32",
+     "name": "timestamp",
+     "type": "uint32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  }
+ ],
+ "match": "verified"
+}

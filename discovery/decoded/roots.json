@@ -1,0 +1,1261 @@
+{
+ "getChainId": {
+  "address": "0xca11bde05977b3631167028862be2a173976ca11",
+  "function": "getChainId()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "oracle": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "oracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x8cf42b08ad13761345531b839487aa4d113955d9"
+ },
+ "getAllMarkets": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "getAllMarkets()",
+  "args": [],
+  "output": "address[]",
+  "value": [
+   "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4e",
+   "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643",
+   "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5",
+   "0x158079ee67fce2f58472a96584a73c7ab9ac95c1",
+   "0x39aa39c021dfbae8fac545936693ac917d5e7563",
+   "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9",
+   "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+   "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407",
+   "0xf5dce57282a584d2746faf1593d3121fcac444dc",
+   "0x35a18000230da775cac24873d00ff85bccded550",
+   "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4",
+   "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+   "0x12392f67bdf24fae0af363c24ac620a2f67dad86",
+   "0xface851a4921ce59e912d19329929ce6da6eb0c7",
+   "0x95b4ef2869ebd94beb4eee400a99824bf5dc325b",
+   "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7",
+   "0xe65cdb6479bac1e22340e4e755fae7e509ecd06c",
+   "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946",
+   "0x041171993284df560249b57358f931d9eb7b925d",
+   "0x7713dd9ca933848f6819f38b8352d9a15ea73f67"
+  ]
+ },
+ "baseToken": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "baseToken()",
+  "args": [],
+  "output": "address",
+  "value": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+ },
+ "baseTokenPriceFeed": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "baseTokenPriceFeed()",
+  "args": [],
+  "output": "address",
+  "value": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+ },
+ "numAssets": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "numAssets()",
+  "args": [],
+  "output": "uint8",
+  "value": 13
+ },
+ "factory": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "factory()",
+  "args": [],
+  "output": "address",
+  "value": "0x1f98431c8ad98523631ae4a59f267346ea31f984"
+ },
+ "WETH": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getSourceOfAsset(address)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  ],
+  "output": "address",
+  "value": "0x5424384b256154046e9667ddfaaa5e550145215e"
+ },
+ "WETHPrice": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getAssetPrice(address)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  ],
+  "output": "uint256",
+  "value": 142947000000
+ },
+ "WETHconfig": {
+  "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+  "function": "getConfiguration(address)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  ],
+  "output": "uint256",
+  "value": 7237005577332262213973186948605395146880074493962650700578598065174817546148
+ },
+ "WETHcom": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": [
+   2,
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+   1000000000000000000,
+   825000000000000000,
+   880000000000000000,
+   930000000000000000,
+   500000000000000000000000
+  ]
+ },
+ "WETH100": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   100
+  ],
+  "output": "address",
+  "value": "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+ },
+ "WETH500": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   500
+  ],
+  "output": "address",
+  "value": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+ },
+ "WETH3000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   3000
+  ],
+  "output": "address",
+  "value": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8"
+ },
+ "WETH10000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   10000
+  ],
+  "output": "address",
+  "value": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387"
+ },
+ "WBTC": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getSourceOfAsset(address)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+  ],
+  "output": "address",
+  "value": "0xdaa4b74c6bac4e25188e64ebc68db5050b690cac"
+ },
+ "WBTCPrice": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getAssetPrice(address)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+  ],
+  "output": "uint256",
+  "value": 4469112604023
+ },
+ "WBTCconfig": {
+  "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+  "function": "getConfiguration(address)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+  ],
+  "output": "uint256",
+  "value": 7237005577332262213973186574460975785800123079532321754501358881158320103332
+ },
+ "WBTCcom": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": [
+   1,
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+   100000000,
+   800000000000000000,
+   850000000000000000,
+   900000000000000000,
+   1000000000000
+  ]
+ },
+ "WBTC100": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   100
+  ],
+  "output": "address",
+  "value": "0x026babd2ae9379525030fc2574e39bc156c10583"
+ },
+ "WBTC500": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   500
+  ],
+  "output": "address",
+  "value": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16"
+ },
+ "WBTC3000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   3000
+  ],
+  "output": "address",
+  "value": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35"
+ },
+ "WBTC10000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   10000
+  ],
+  "output": "address",
+  "value": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c"
+ },
+ "wstETH": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getSourceOfAsset(address)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0"
+  ],
+  "output": "address",
+  "value": "0xe1d97bf61901b075e9626c8a2340a7de385861ef"
+ },
+ "wstETHPrice": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getAssetPrice(address)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0"
+  ],
+  "output": "uint256",
+  "value": 178984985426
+ },
+ "wstETHconfig": {
+  "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+  "function": "getConfiguration(address)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0"
+  ],
+  "output": "uint256",
+  "value": 7237005577332262213973186948605395038049532336722511970045592285677319888604
+ },
+ "wstETHcom": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": [
+   5,
+   "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "0xa2699232b341881b1ed85d91592b7c259e029acf",
+   1000000000000000000,
+   820000000000000000,
+   860000000000000000,
+   910000000000000000,
+   75000000000000000000000
+  ]
+ },
+ "wstETH100": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   100
+  ],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "wstETH500": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   500
+  ],
+  "output": "address",
+  "value": "0x4622df6fb2d9bee0dcdacf545acdb6a2b2f4f863"
+ },
+ "wstETH3000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   3000
+  ],
+  "output": "address",
+  "value": "0x173821f6ad4c5324cd35753a9fd12d92f2eaab29"
+ },
+ "wstETH10000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   10000
+  ],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "sUSDe": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getSourceOfAsset(address)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+  ],
+  "output": "address",
+  "value": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec"
+ },
+ "sUSDePrice": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getAssetPrice(address)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+  ],
+  "output": "uint256",
+  "value": 126266977
+ },
+ "sUSDeconfig": {
+  "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+  "function": "getConfiguration(address)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+  ],
+  "output": "uint256",
+  "value": 7237005577332262213973186568752002873154406925642721312074240753356260507648
+ },
+ "sUSDecom": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": null
+ },
+ "sUSDe100": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   100
+  ],
+  "output": "address",
+  "value": "0x64cf83e9554a99aca4e23515908b706e1013071f"
+ },
+ "sUSDe500": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   500
+  ],
+  "output": "address",
+  "value": "0x4e0f19d310c31be732bae1a53b465087fdbdeab8"
+ },
+ "sUSDe3000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   3000
+  ],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "sUSDe10000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   10000
+  ],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "USDC": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getSourceOfAsset(address)",
+  "args": [
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  ],
+  "output": "address",
+  "value": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b"
+ },
+ "USDCPrice": {
+  "address": "0x54586be62e3c3580375ae3723c145253060ca0c2",
+  "function": "getAssetPrice(address)",
+  "args": [
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  ],
+  "output": "uint256",
+  "value": 99983839
+ },
+ "USDCconfig": {
+  "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+  "function": "getConfiguration(address)",
+  "args": [
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  ],
+  "output": "uint256",
+  "value": 7237005577332262213973186574461391166225739200825109406454957608669919313920
+ },
+ "USDCcom": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": null
+ },
+ "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   266493045302,
+   259699921463592535,
+   244774110832,
+   237731991180599441,
+   1797550391,
+   0
+  ]
+ },
+ "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   625000000000000000
+  ]
+ },
+ "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1estate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   610,
+   609435207,
+   0,
+   0,
+   1781785379,
+   0
+  ]
+ },
+ "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   77748412991934,
+   67316562797544367896,
+   71428202998702,
+   60596108458334818609,
+   1797550391,
+   0
+  ]
+ },
+ "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xae4750d0813b5e37a51f7629beedd72af1f9ca35",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   385000000000000000
+  ]
+ },
+ "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   0,
+   0,
+   0,
+   0,
+   1740356927,
+   0
+  ]
+ },
+ "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   770000000000000000
+  ]
+ },
+ "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   11,
+   10999224,
+   0,
+   0,
+   1781780003,
+   0
+  ]
+ },
+ "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "0x167d283acac1b9ff39466a75aa82902f340f1f4d",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   167637881570,
+   156107215913545450,
+   156336807543,
+   144144475687114973,
+   1797531695,
+   0
+  ]
+ },
+ "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   1170887,
+   1128740391301,
+   413,
+   396935888,
+   1796757239,
+   0
+  ]
+ },
+ "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "0x4dba941060e6aea542c07efb855e81cc34ffb1fc",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431fstate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   659662,
+   659662000000,
+   0,
+   0,
+   1794772043,
+   0
+  ]
+ },
+ "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   965000000000000000
+  ]
+ },
+ "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93estate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   1001000,
+   1001000000000,
+   910000,
+   910000000000,
+   1777469987,
+   0
+  ]
+ },
+ "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   1001000,
+   1001000000000,
+   910000,
+   910000000000,
+   1776377771,
+   0
+  ]
+ },
+ "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdc6fd5831277c693b1054e19e94047cb37c77615",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   12255503910,
+   7652907732053200,
+   12254440928,
+   4252435968455714,
+   1797405383,
+   0
+  ]
+ },
+ "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   46231515539647,
+   45029462607311930981,
+   42490244737940,
+   41242316716508595660,
+   1797550391,
+   0
+  ]
+ },
+ "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   945000000000000000
+  ]
+ },
+ "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42cstate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   1001000,
+   1001000000000,
+   910000,
+   910000000000,
+   1777470179,
+   0
+  ]
+ },
+ "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+   "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   915000000000000000
+  ]
+ },
+ "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcabstate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   9548296055,
+   8625088347268993,
+   8623634305,
+   7667784753660921,
+   1797464183,
+   0
+  ]
+ },
+ "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   0,
+   0,
+   0,
+   0,
+   1776357527,
+   0
+  ]
+ },
+ "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xa22851b7ef9e5432e3f0b9448a9b032cad7b4123",
+   "0x0000000000000000000000000000000000000000",
+   860000000000000000
+  ]
+ },
+ "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   0,
+   0,
+   0,
+   0,
+   1795153631,
+   0
+  ]
+ },
+ "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x0f948cba8231db7898ef36a4212581ad7b1b4580",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cdstate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   10268072582474,
+   9874497534691124406,
+   9435997218309,
+   9024970553580921652,
+   1797550955,
+   0
+  ]
+ },
+ "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   0,
+   0,
+   0,
+   0,
+   1775990399,
+   0
+  ]
+ },
+ "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   625000000000000000
+  ]
+ },
+ "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   272437,
+   51537456245,
+   35491,
+   6713198787,
+   1790759879,
+   0
+  ]
+ },
+ "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xe37e2c0d6c28f67e999fc27d6c4c3955700f0b02",
+   "0x0000000000000000000000000000000000000000",
+   860000000000000000
+  ]
+ },
+ "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5cstate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   1000000000,
+   1000000000000000,
+   1000000000,
+   1000000000000000,
+   1790977367,
+   0
+  ]
+ },
+ "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "0x48f7e36eb6b826b2df4b2e630b62cd25e89e40e2",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86ccstate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   28705131788414,
+   24843540278987203229,
+   26377386406434,
+   22362737205087109896,
+   1797550391,
+   0
+  ]
+ },
+ "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529deastate": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   0,
+   0,
+   0,
+   0,
+   1776011111,
+   0
+  ]
+ },
+ "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   1001000,
+   1001000000000,
+   910000,
+   910000000000,
+   1776376391,
+   0
+  ]
+ },
+ "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+   "0x0000000000000000000000000000000000000000",
+   915000000000000000
+  ]
+ },
+ "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   101985485783584,
+   101985485783584000000,
+   101985485783584,
+   101985485783584000000,
+   1796387147,
+   0
+  ]
+ },
+ "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xe234cadd30ee0df63a093fe541bd1c4f48c99629",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   860000000000000000
+  ]
+ },
+ "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   0,
+   0,
+   0,
+   0,
+   1764205499,
+   0
+  ]
+ },
+ "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "idToMarketParams(bytes32)",
+  "args": [
+   "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372"
+  ],
+  "output": "(address,address,address,address,uint256)",
+  "value": [
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "0xdc6fd5831277c693b1054e19e94047cb37c77615",
+   "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+   915000000000000000
+  ]
+ },
+ "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372state": {
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "function": "market(bytes32)",
+  "args": [
+   "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372"
+  ],
+  "output": "(uint128,uint128,uint128,uint128,uint128,uint128)",
+  "value": [
+   122168,
+   112160714677,
+   15163,
+   16077813792,
+   1780938503,
+   0
+  ]
+ }
+}

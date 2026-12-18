@@ -1,0 +1,42 @@
+{
+ "500": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    500000000000000000000,
+    3000,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   712398887378,
+   2099789279370265448752556119190210,
+   3,
+   153767
+  ]
+ },
+ "1000": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    1000000000000000000000,
+    3000,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   1419482945922,
+   2107552000395526952133002277548066,
+   4,
+   171350
+  ]
+ }
+}

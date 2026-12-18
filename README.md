@@ -12,6 +12,12 @@ This project investigates how these dependencies affect portfolio losses, positi
 
 ## Key findings
 
+### Identical feeds and shared exit pools
+
+At [Ethereum block 26,653,421](https://etherscan.io/block/26653421), Compound III and a Morpho Blue WETH/USDC market read the same [Chainlink ETH/USD secondary proxy](https://etherscan.io/address/0xc0053f3fbccd593758258334dfce24c2a9a673ad#readContract). Pricing two hypothetical 100 WETH exits separately overstated joint proceeds by 2,481.90 USDC in the Uniswap V3 0.05% pool and 219.28 USDC in the 0.30% pool. Shared exposure depends on route choice. These are contract quotes before gas.
+
+[Read the cross-protocol study](outputs/discovery/report.md) · [Inspect the dependency graph](outputs/discovery/graph.json) · [Reproduce the experiment](discovery/README.md)
+
 ### Shared oracle dependencies
 
 A block-pinned comparison at Ethereum [block 26,653,421](https://etherscan.io/block/26653421) identified a common pricing dependency in two sUSDe-backed USDC lending markets.
@@ -37,7 +43,7 @@ For an illustrative 5x leveraged position with $5 million in collateral and $4 m
 | 10% | $500,000 (50%) |
 | 20% | $1,000,000 (100%) |
 
-These are hypothetical static stress calculations, not observed losses or forecasts. They assume unchanged debt value and exclude financing, liquidation and additional execution costs. The December 2026 oracle comparison is separate from the October 2025 frozen replay; the linked contracts and block identify the observation point, not a claim that this later snapshot is included in the archived replay files.
+These are hypothetical static stress calculations, not observed losses or forecasts. They assume unchanged debt value and exclude financing, liquidation and additional execution costs. The December 2026 oracle comparison has its own [block-pinned evidence](discovery/raw/), separate from the October 2025 frozen replay.
 
 ### Historical stress replay: October 10–11, 2025
 
@@ -159,6 +165,7 @@ An internal executable health factor is a proposed monitoring metric, not a prot
 
 ```text
 src/defi_risk/   Risk engine, adapters and CLI
+discovery/       Cross-protocol oracle and exit pool investigation
 historical/      Archive collection, verification and replay
 fixtures/        Offline scenario inputs and saved observations
 outputs/         Research reports and numerical results

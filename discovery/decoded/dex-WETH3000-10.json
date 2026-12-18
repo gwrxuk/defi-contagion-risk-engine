@@ -1,0 +1,102 @@
+{
+ "110": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    110000000000000000000,
+    3000,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   157196659865,
+   2093559298260180900823831039665260,
+   2,
+   129517
+  ]
+ },
+ "120": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    120000000000000000000,
+    3000,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   171474103175,
+   2093720064351292100982560929818212,
+   2,
+   123033
+  ]
+ },
+ "130": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    130000000000000000000,
+    3000,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   185749354069,
+   2093880830442403301141290819971164,
+   2,
+   123047
+  ]
+ },
+ "140": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    140000000000000000000,
+    3000,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   200022413052,
+   2094041596533514501300020710124116,
+   2,
+   123043
+  ]
+ },
+ "150": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    150000000000000000000,
+    3000,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   214293280629,
+   2094202362624625701458750600277068,
+   2,
+   123017
+  ]
+ }
+}

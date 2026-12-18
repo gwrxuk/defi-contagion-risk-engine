@@ -1,0 +1,582 @@
+{
+ "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4e": {
+  "address": "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4e",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cBAT"
+ },
+ "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4elisted": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4e"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   340000000000000000,
+   true
+  ]
+ },
+ "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4eprice": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4e"
+  ],
+  "output": "uint256",
+  "value": 61819300000000000
+ },
+ "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643": {
+  "address": "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cDAI"
+ },
+ "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   835000000000000000,
+   true
+  ]
+ },
+ "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643"
+  ],
+  "output": "uint256",
+  "value": 999119000000000000
+ },
+ "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5": {
+  "address": "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cETH"
+ },
+ "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   825000000000000000,
+   true
+  ]
+ },
+ "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5"
+  ],
+  "output": "uint256",
+  "value": 1430277866070000000000
+ },
+ "0x158079ee67fce2f58472a96584a73c7ab9ac95c1": {
+  "address": "0x158079ee67fce2f58472a96584a73c7ab9ac95c1",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cREP"
+ },
+ "0x158079ee67fce2f58472a96584a73c7ab9ac95c1listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x158079ee67fce2f58472a96584a73c7ab9ac95c1"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   false
+  ]
+ },
+ "0x158079ee67fce2f58472a96584a73c7ab9ac95c1price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x158079ee67fce2f58472a96584a73c7ab9ac95c1"
+  ],
+  "output": "uint256",
+  "value": 6433680000000000000
+ },
+ "0x39aa39c021dfbae8fac545936693ac917d5e7563": {
+  "address": "0x39aa39c021dfbae8fac545936693ac917d5e7563",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cUSDC"
+ },
+ "0x39aa39c021dfbae8fac545936693ac917d5e7563listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x39aa39c021dfbae8fac545936693ac917d5e7563"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   845000000000000000,
+   true
+  ]
+ },
+ "0x39aa39c021dfbae8fac545936693ac917d5e7563price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x39aa39c021dfbae8fac545936693ac917d5e7563"
+  ],
+  "output": "uint256",
+  "value": 999806450000000000000000000000
+ },
+ "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9": {
+  "address": "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cUSDT"
+ },
+ "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   true
+  ]
+ },
+ "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9"
+  ],
+  "output": "uint256",
+  "value": 998879570000000000000000000000
+ },
+ "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4": {
+  "address": "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cWBTC"
+ },
+ "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   600000000000000000,
+   true
+  ]
+ },
+ "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4"
+  ],
+  "output": "uint256",
+  "value": 446949293422900000000000000000000
+ },
+ "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407": {
+  "address": "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cZRX"
+ },
+ "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   true
+  ]
+ },
+ "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407"
+  ],
+  "output": "uint256",
+  "value": 64604780000000000
+ },
+ "0xf5dce57282a584d2746faf1593d3121fcac444dc": {
+  "address": "0xf5dce57282a584d2746faf1593d3121fcac444dc",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cDAI"
+ },
+ "0xf5dce57282a584d2746faf1593d3121fcac444dclisted": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0xf5dce57282a584d2746faf1593d3121fcac444dc"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   false
+  ]
+ },
+ "0xf5dce57282a584d2746faf1593d3121fcac444dcprice": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0xf5dce57282a584d2746faf1593d3121fcac444dc"
+  ],
+  "output": "uint256",
+  "value": 14426337000000000000
+ },
+ "0x35a18000230da775cac24873d00ff85bccded550": {
+  "address": "0x35a18000230da775cac24873d00ff85bccded550",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cUNI"
+ },
+ "0x35a18000230da775cac24873d00ff85bccded550listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x35a18000230da775cac24873d00ff85bccded550"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   400000000000000000,
+   true
+  ]
+ },
+ "0x35a18000230da775cac24873d00ff85bccded550price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x35a18000230da775cac24873d00ff85bccded550"
+  ],
+  "output": "uint256",
+  "value": 3987688130000000000
+ },
+ "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4": {
+  "address": "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cCOMP"
+ },
+ "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   true
+  ]
+ },
+ "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4"
+  ],
+  "output": "uint256",
+  "value": 10634255810000000000
+ },
+ "0xccf4429db6322d5c611ee964527d42e5d685dd6a": {
+  "address": "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cWBTC"
+ },
+ "0xccf4429db6322d5c611ee964527d42e5d685dd6alisted": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0xccf4429db6322d5c611ee964527d42e5d685dd6a"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   690000000000000000,
+   false
+  ]
+ },
+ "0xccf4429db6322d5c611ee964527d42e5d685dd6aprice": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0xccf4429db6322d5c611ee964527d42e5d685dd6a"
+  ],
+  "output": "uint256",
+  "value": 446949293422900000000000000000000
+ },
+ "0x12392f67bdf24fae0af363c24ac620a2f67dad86": {
+  "address": "0x12392f67bdf24fae0af363c24ac620a2f67dad86",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cTUSD"
+ },
+ "0x12392f67bdf24fae0af363c24ac620a2f67dad86listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x12392f67bdf24fae0af363c24ac620a2f67dad86"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   false
+  ]
+ },
+ "0x12392f67bdf24fae0af363c24ac620a2f67dad86price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x12392f67bdf24fae0af363c24ac620a2f67dad86"
+  ],
+  "output": "uint256",
+  "value": 998478260000000000
+ },
+ "0xface851a4921ce59e912d19329929ce6da6eb0c7": {
+  "address": "0xface851a4921ce59e912d19329929ce6da6eb0c7",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cLINK"
+ },
+ "0xface851a4921ce59e912d19329929ce6da6eb0c7listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0xface851a4921ce59e912d19329929ce6da6eb0c7"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   260000000000000000,
+   false
+  ]
+ },
+ "0xface851a4921ce59e912d19329929ce6da6eb0c7price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0xface851a4921ce59e912d19329929ce6da6eb0c7"
+  ],
+  "output": "uint256",
+  "value": 7431000000000000000
+ },
+ "0x95b4ef2869ebd94beb4eee400a99824bf5dc325b": {
+  "address": "0x95b4ef2869ebd94beb4eee400a99824bf5dc325b",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cMKR"
+ },
+ "0x95b4ef2869ebd94beb4eee400a99824bf5dc325blisted": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x95b4ef2869ebd94beb4eee400a99824bf5dc325b"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   180000000000000000,
+   false
+  ]
+ },
+ "0x95b4ef2869ebd94beb4eee400a99824bf5dc325bprice": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x95b4ef2869ebd94beb4eee400a99824bf5dc325b"
+  ],
+  "output": "uint256",
+  "value": 1063755923810000000000
+ },
+ "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7": {
+  "address": "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cSUSHI"
+ },
+ "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   120000000000000000,
+   false
+  ]
+ },
+ "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7"
+  ],
+  "output": "uint256",
+  "value": 123755260000000000
+ },
+ "0xe65cdb6479bac1e22340e4e755fae7e509ecd06c": {
+  "address": "0xe65cdb6479bac1e22340e4e755fae7e509ecd06c",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cAAVE"
+ },
+ "0xe65cdb6479bac1e22340e4e755fae7e509ecd06clisted": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0xe65cdb6479bac1e22340e4e755fae7e509ecd06c"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   80000000000000000,
+   false
+  ]
+ },
+ "0xe65cdb6479bac1e22340e4e755fae7e509ecd06cprice": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0xe65cdb6479bac1e22340e4e755fae7e509ecd06c"
+  ],
+  "output": "uint256",
+  "value": 91218080010000000000
+ },
+ "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946": {
+  "address": "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cYFI"
+ },
+ "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   100000000000000000,
+   false
+  ]
+ },
+ "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946"
+  ],
+  "output": "uint256",
+  "value": 1404577150000000000000
+ },
+ "0x041171993284df560249b57358f931d9eb7b925d": {
+  "address": "0x041171993284df560249b57358f931d9eb7b925d",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cUSDP"
+ },
+ "0x041171993284df560249b57358f931d9eb7b925dlisted": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x041171993284df560249b57358f931d9eb7b925d"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   false
+  ]
+ },
+ "0x041171993284df560249b57358f931d9eb7b925dprice": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x041171993284df560249b57358f931d9eb7b925d"
+  ],
+  "output": "uint256",
+  "value": 1000000000000000000
+ },
+ "0x7713dd9ca933848f6819f38b8352d9a15ea73f67": {
+  "address": "0x7713dd9ca933848f6819f38b8352d9a15ea73f67",
+  "function": "symbol()",
+  "args": [],
+  "output": "string",
+  "value": "cFEI"
+ },
+ "0x7713dd9ca933848f6819f38b8352d9a15ea73f67listed": {
+  "address": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+  "function": "markets(address)",
+  "args": [
+   "0x7713dd9ca933848f6819f38b8352d9a15ea73f67"
+  ],
+  "output": "(bool,uint256,bool)",
+  "value": [
+   true,
+   0,
+   false
+  ]
+ },
+ "0x7713dd9ca933848f6819f38b8352d9a15ea73f67price": {
+  "address": "0x8cf42b08ad13761345531b839487aa4d113955d9",
+  "function": "getUnderlyingPrice(address)",
+  "args": [
+   "0x7713dd9ca933848f6819f38b8352d9a15ea73f67"
+  ],
+  "output": "uint256",
+  "value": 1001094000000000000
+ }
+}

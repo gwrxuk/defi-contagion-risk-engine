@@ -1,0 +1,651 @@
+{
+ "url": "https://eth.blockscout.com/api/v2/smart-contracts/0x2e787629c3b7545271240a87197108823ce8303b",
+ "name": "Api3ServerV1OevExtension",
+ "abi": [
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "accessControlRegistry_",
+     "type": "address"
+    },
+    {
+     "internalType": "string",
+     "name": "adminRoleDescription_",
+     "type": "string"
+    },
+    {
+     "internalType": "address",
+     "name": "manager_",
+     "type": "address"
+    },
+    {
+     "internalType": "address",
+     "name": "api3ServerV1_",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "constructor"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint256",
+     "name": "dappId",
+     "type": "uint256"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "updater",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "bidAmount",
+     "type": "uint256"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "signedDataTimestampCutoff",
+     "type": "uint256"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "auctioneer",
+     "type": "address"
+    }
+   ],
+   "name": "PaidOevBid",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "bytes32",
+     "name": "beaconSetId",
+     "type": "bytes32"
+    },
+    {
+     "indexed": false,
+     "internalType": "int224",
+     "name": "value",
+     "type": "int224"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "timestamp",
+     "type": "uint32"
+    }
+   ],
+   "name": "UpdatedBeaconSetWithBeacons",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "bytes32",
+     "name": "beaconId",
+     "type": "bytes32"
+    },
+    {
+     "indexed": false,
+     "internalType": "int224",
+     "name": "value",
+     "type": "int224"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "timestamp",
+     "type": "uint32"
+    }
+   ],
+   "name": "UpdatedBeaconWithSignedData",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint256",
+     "name": "dappId",
+     "type": "uint256"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "updater",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "dataFeedId",
+     "type": "bytes32"
+    },
+    {
+     "indexed": false,
+     "internalType": "int224",
+     "name": "updatedValue",
+     "type": "int224"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "updatedTimestamp",
+     "type": "uint32"
+    }
+   ],
+   "name": "UpdatedDappOevDataFeed",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "recipient",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "sender",
+     "type": "address"
+    }
+   ],
+   "name": "Withdrew",
+   "type": "event"
+  },
+  {
+   "inputs": [],
+   "name": "AUCTIONEER_ROLE_DESCRIPTION",
+   "outputs": [
+    {
+     "internalType": "string",
+     "name": "",
+     "type": "string"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "WITHDRAWER_ROLE_DESCRIPTION",
+   "outputs": [
+    {
+     "internalType": "string",
+     "name": "",
+     "type": "string"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "accessControlRegistry",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "adminRole",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "adminRoleDescription",
+   "outputs": [
+    {
+     "internalType": "string",
+     "name": "",
+     "type": "string"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "api3ServerV1",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "auctioneerRole",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "account",
+     "type": "address"
+    }
+   ],
+   "name": "containsBytecode",
+   "outputs": [
+    {
+     "internalType": "bool",
+     "name": "",
+     "type": "bool"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "name": "dappIdToLastPaidBid",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "updater",
+     "type": "address"
+    },
+    {
+     "internalType": "uint32",
+     "name": "signedDataTimestampCutoff",
+     "type": "uint32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "account",
+     "type": "address"
+    }
+   ],
+   "name": "getBalance",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "getBlockBasefee",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "getBlockNumber",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "getBlockTimestamp",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "getChainId",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "manager",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes[]",
+     "name": "data",
+     "type": "bytes[]"
+    }
+   ],
+   "name": "multicall",
+   "outputs": [
+    {
+     "internalType": "bytes[]",
+     "name": "returndata",
+     "type": "bytes[]"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "dappId",
+     "type": "uint256"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "dataFeedId",
+     "type": "bytes32"
+    }
+   ],
+   "name": "oevDataFeed",
+   "outputs": [
+    {
+     "internalType": "int224",
+     "name": "value",
+     "type": "int224"
+    },
+    {
+     "internalType": "uint32",
+     "name": "timestamp",
+     "type": "uint32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "dappId",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256",
+     "name": "bidAmount",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint32",
+     "name": "signedDataTimestampCutoff",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes",
+     "name": "signature",
+     "type": "bytes"
+    },
+    {
+     "internalType": "bytes",
+     "name": "data",
+     "type": "bytes"
+    }
+   ],
+   "name": "payOevBid",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "dappId",
+     "type": "uint256"
+    },
+    {
+     "internalType": "bytes[]",
+     "name": "signedData",
+     "type": "bytes[]"
+    }
+   ],
+   "name": "simulateDappOevDataFeedUpdate",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "baseDataFeedId",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "int224",
+     "name": "updatedValue",
+     "type": "int224"
+    },
+    {
+     "internalType": "uint32",
+     "name": "updatedTimestamp",
+     "type": "uint32"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "target",
+     "type": "address"
+    },
+    {
+     "internalType": "bytes",
+     "name": "data",
+     "type": "bytes"
+    }
+   ],
+   "name": "simulateExternalCall",
+   "outputs": [
+    {
+     "internalType": "bytes",
+     "name": "",
+     "type": "bytes"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes[]",
+     "name": "data",
+     "type": "bytes[]"
+    }
+   ],
+   "name": "tryMulticall",
+   "outputs": [
+    {
+     "internalType": "bool[]",
+     "name": "successes",
+     "type": "bool[]"
+    },
+    {
+     "internalType": "bytes[]",
+     "name": "returndata",
+     "type": "bytes[]"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32[]",
+     "name": "beaconIds",
+     "type": "bytes32[]"
+    }
+   ],
+   "name": "updateBeaconSetWithBeacons",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "beaconSetId",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "dappId",
+     "type": "uint256"
+    },
+    {
+     "internalType": "bytes[]",
+     "name": "signedData",
+     "type": "bytes[]"
+    }
+   ],
+   "name": "updateDappOevDataFeed",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "baseDataFeedId",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "int224",
+     "name": "updatedValue",
+     "type": "int224"
+    },
+    {
+     "internalType": "uint32",
+     "name": "updatedTimestamp",
+     "type": "uint32"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "recipient",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    }
+   ],
+   "name": "withdraw",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "withdrawerRole",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "stateMutability": "payable",
+   "type": "receive"
+  }
+ ],
+ "match": "verified"
+}

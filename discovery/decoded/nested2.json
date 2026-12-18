@@ -1,0 +1,99 @@
+{
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/decimals": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/description": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": null
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/latestAnswer": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": null
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/latestRoundData": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": null
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/decimals": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/description": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "BTC / USD"
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/latestAnswer": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 4466036600000
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/latestRoundData": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   16855,
+   4466036600000,
+   1797550746,
+   1797550787,
+   16855
+  ]
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/typeAndVersion": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "DualAggregator 1.0.0"
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/decimals": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/description": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": null
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/latestAnswer": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": null
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/latestRoundData": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": null
+ }
+}

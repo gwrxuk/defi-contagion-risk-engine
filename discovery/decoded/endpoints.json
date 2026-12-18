@@ -1,0 +1,72 @@
+{
+ "aaveOracle": {
+  "address": "0x2f39d218133afab8f2b819b1066c7e434ad94e9e",
+  "function": "getPriceOracle()",
+  "args": [],
+  "output": "address",
+  "value": "0x54586be62e3c3580375ae3723c145253060ca0c2"
+ },
+ "WETH": {
+  "address": "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": null
+ },
+ "WBTC": {
+  "address": "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": null
+ },
+ "wstETH": {
+  "address": "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2",
+  "function": "getAssetInfoByAddress(address)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0"
+  ],
+  "output": "(uint8,address,address,uint64,uint64,uint64,uint64,uint128)",
+  "value": null
+ },
+ "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874/dapiName": {
+  "address": "0x709944a48caf83535e43471680fda4905fb3920a",
+  "function": "dapiNameHashToDataFeedId(bytes32)",
+  "args": [
+   "0x228ffa116d7cb33d822dc4f1ba986ee7ecfa6b6b570aab9663f30f560df7f880"
+  ],
+  "output": "uint256",
+  "value": 18612424763947704631777981084195867723943000236846698035672201130933026106552
+ },
+ "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a/dapiName": {
+  "address": "0x709944a48caf83535e43471680fda4905fb3920a",
+  "function": "dapiNameHashToDataFeedId(bytes32)",
+  "args": [
+   "0x9e6138f8f57d7b493a8364edb0a0ac92399dfd890eecb9121050836a1749ba42"
+  ],
+  "output": "uint256",
+  "value": 114125635497292221757888702087891714906369214024818387928153305139157507429406
+ },
+ "0x4c7a561d15001c6ee5e05996591419b11962fa1a/dapiName": {
+  "address": "0x709944a48caf83535e43471680fda4905fb3920a",
+  "function": "dapiNameHashToDataFeedId(bytes32)",
+  "args": [
+   "0x228ffa116d7cb33d822dc4f1ba986ee7ecfa6b6b570aab9663f30f560df7f880"
+  ],
+  "output": "uint256",
+  "value": 18612424763947704631777981084195867723943000236846698035672201130933026106552
+ },
+ "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526/dapiName": {
+  "address": "0x709944a48caf83535e43471680fda4905fb3920a",
+  "function": "dapiNameHashToDataFeedId(bytes32)",
+  "args": [
+   "0x4291cd9e354c309a63b4a41d0de370e9494d5d59a306af07636abaf68159e043"
+  ],
+  "output": "uint256",
+  "value": 13816420427677086719971723374320450963484492634839335941596245162996269338120
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "assetList": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "assetList()",
+  "args": [],
+  "output": "address",
+  "value": "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2"
+ },
+ "addresses": {
+  "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+  "function": "ADDRESSES_PROVIDER()",
+  "args": [],
+  "output": "address",
+  "value": "0x2f39d218133afab8f2b819b1066c7e434ad94e9e"
+ },
+ "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874/api3ServerV1": {
+  "address": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+  "function": "api3ServerV1()",
+  "args": [],
+  "output": "address",
+  "value": "0x709944a48caf83535e43471680fda4905fb3920a"
+ },
+ "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874/api3ServerV1OevExtension": {
+  "address": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+  "function": "api3ServerV1OevExtension()",
+  "args": [],
+  "output": "address",
+  "value": "0x2e787629c3b7545271240a87197108823ce8303b"
+ },
+ "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874/dappId": {
+  "address": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+  "function": "dappId()",
+  "args": [],
+  "output": "uint256",
+  "value": 17365895289527114663535864735618425419649114899813330533457675828227311300257
+ },
+ "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874/dapiName": {
+  "address": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+  "function": "dapiName()",
+  "args": [],
+  "output": "uint256",
+  "value": 38593711566007035851484234020501317129214951680389207057533527536832249593856
+ },
+ "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874/latestAnswer": {
+  "address": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "uint256",
+  "value": 999787980000000000
+ },
+ "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a/api3ServerV1": {
+  "address": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+  "function": "api3ServerV1()",
+  "args": [],
+  "output": "address",
+  "value": "0x709944a48caf83535e43471680fda4905fb3920a"
+ },
+ "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a/api3ServerV1OevExtension": {
+  "address": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+  "function": "api3ServerV1OevExtension()",
+  "args": [],
+  "output": "address",
+  "value": "0x2e787629c3b7545271240a87197108823ce8303b"
+ },
+ "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a/dappId": {
+  "address": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+  "function": "dappId()",
+  "args": [],
+  "output": "uint256",
+  "value": 97381820396112656280419316871158196729529109392117797943603702394619445769965
+ },
+ "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a/dapiName": {
+  "address": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+  "function": "dapiName()",
+  "args": [],
+  "output": "uint256",
+  "value": 31358499907527025641295915200993595671733733311681715784043293642848928268288
+ },
+ "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a/latestAnswer": {
+  "address": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "uint256",
+  "value": 1440395000000000000000
+ },
+ "0x3ea363b8ce16a26bff70484883587dcf7e53c27d/WST_ETH": {
+  "address": "0x3ea363b8ce16a26bff70484883587dcf7e53c27d",
+  "function": "WST_ETH()",
+  "args": [],
+  "output": "address",
+  "value": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+ },
+ "0x4c7a561d15001c6ee5e05996591419b11962fa1a/api3ServerV1": {
+  "address": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+  "function": "api3ServerV1()",
+  "args": [],
+  "output": "address",
+  "value": "0x709944a48caf83535e43471680fda4905fb3920a"
+ },
+ "0x4c7a561d15001c6ee5e05996591419b11962fa1a/api3ServerV1OevExtension": {
+  "address": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+  "function": "api3ServerV1OevExtension()",
+  "args": [],
+  "output": "address",
+  "value": "0x2e787629c3b7545271240a87197108823ce8303b"
+ },
+ "0x4c7a561d15001c6ee5e05996591419b11962fa1a/dappId": {
+  "address": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+  "function": "dappId()",
+  "args": [],
+  "output": "uint256",
+  "value": 97381820396112656280419316871158196729529109392117797943603702394619445769965
+ },
+ "0x4c7a561d15001c6ee5e05996591419b11962fa1a/dapiName": {
+  "address": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+  "function": "dapiName()",
+  "args": [],
+  "output": "uint256",
+  "value": 38593711566007035851484234020501317129214951680389207057533527536832249593856
+ },
+ "0x4c7a561d15001c6ee5e05996591419b11962fa1a/latestAnswer": {
+  "address": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "uint256",
+  "value": 999787980000000000
+ },
+ "0x86392dc19c0b719886221c78ab11eb8cf5c52812/aggregator": {
+  "address": "0x86392dc19c0b719886221c78ab11eb8cf5c52812",
+  "function": "aggregator()",
+  "args": [],
+  "output": "address",
+  "value": "0xc9c8efa84eab332d1950e5ba0a913b090775825c"
+ },
+ "0x86392dc19c0b719886221c78ab11eb8cf5c52812/latestAnswer": {
+  "address": "0x86392dc19c0b719886221c78ab11eb8cf5c52812",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 999020207363484000
+ },
+ "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526/api3ServerV1": {
+  "address": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+  "function": "api3ServerV1()",
+  "args": [],
+  "output": "address",
+  "value": "0x709944a48caf83535e43471680fda4905fb3920a"
+ },
+ "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526/api3ServerV1OevExtension": {
+  "address": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+  "function": "api3ServerV1OevExtension()",
+  "args": [],
+  "output": "address",
+  "value": "0x2e787629c3b7545271240a87197108823ce8303b"
+ },
+ "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526/dappId": {
+  "address": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+  "function": "dappId()",
+  "args": [],
+  "output": "uint256",
+  "value": 17365895289527114663535864735618425419649114899813330533457675828227311300257
+ },
+ "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526/dapiName": {
+  "address": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+  "function": "dapiName()",
+  "args": [],
+  "output": "uint256",
+  "value": 30001526853045492523357005546643722866450963423336379572273124267635077283840
+ },
+ "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526/latestAnswer": {
+  "address": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "uint256",
+  "value": 45406320000000000000000
+ },
+ "WETHsupply": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "totalsCollateral(address)",
+  "args": [
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  ],
+  "output": "(uint128,uint128)",
+  "value": [
+   80191426475147334006439,
+   0
+  ]
+ },
+ "WBTCsupply": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "totalsCollateral(address)",
+  "args": [
+   "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+  ],
+  "output": "(uint128,uint128)",
+  "value": [
+   363428917611,
+   0
+  ]
+ },
+ "wstETHsupply": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "totalsCollateral(address)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0"
+  ],
+  "output": "(uint128,uint128)",
+  "value": [
+   29680838675648952541739,
+   0
+  ]
+ }
+}

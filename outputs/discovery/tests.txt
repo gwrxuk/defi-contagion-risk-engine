@@ -1,0 +1,5 @@
+36 markets, 32 cross-protocol comparisons, 41 splits
+844/934 decoded calls, including repeat reads. All calldata and results match.
+.............................                                            [100%]
+29 passed in 12.71s
+Report and graph reproduced byte for byte from a clean git archive.

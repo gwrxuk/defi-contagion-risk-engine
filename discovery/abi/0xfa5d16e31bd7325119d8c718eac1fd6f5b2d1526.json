@@ -1,0 +1,72 @@
+{
+ "url": "https://eth.blockscout.com/api/v2/smart-contracts/0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+ "name": "ERC1967Proxy",
+ "abi": [
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "implementation",
+     "type": "address"
+    },
+    {
+     "internalType": "bytes",
+     "name": "_data",
+     "type": "bytes"
+    }
+   ],
+   "stateMutability": "payable",
+   "type": "constructor"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "target",
+     "type": "address"
+    }
+   ],
+   "name": "AddressEmptyCode",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "implementation",
+     "type": "address"
+    }
+   ],
+   "name": "ERC1967InvalidImplementation",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "ERC1967NonPayable",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "FailedInnerCall",
+   "type": "error"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "implementation",
+     "type": "address"
+    }
+   ],
+   "name": "Upgraded",
+   "type": "event"
+  },
+  {
+   "stateMutability": "payable",
+   "type": "fallback"
+  }
+ ],
+ "match": "verified"
+}

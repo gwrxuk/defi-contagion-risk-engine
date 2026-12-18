@@ -1,0 +1,37 @@
+{
+ "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3/decimals": {
+  "address": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3/description": {
+  "address": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": null
+ },
+ "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3/latestAnswer": {
+  "address": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": null
+ },
+ "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3/latestRoundData": {
+  "address": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": null
+ },
+ "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3/typeAndVersion": {
+  "address": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "AccessControlledOCR2Aggregator 1.0.0"
+ }
+}

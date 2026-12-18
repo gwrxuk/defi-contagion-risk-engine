@@ -1,0 +1,278 @@
+{
+ "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe/decimals": {
+  "address": "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 18
+ },
+ "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe/description": {
+  "address": "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": null
+ },
+ "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe/latestAnswer": {
+  "address": "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": null
+ },
+ "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe/latestRoundData": {
+  "address": "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": null
+ },
+ "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe/typeAndVersion": {
+  "address": "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "AccessControlledOCR2Aggregator 1.0.0"
+ },
+ "0x3e7d1eab13ad0104d2750b8863b489d65364e32d/aggregator": {
+  "address": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+  "function": "aggregator()",
+  "args": [],
+  "output": "address",
+  "value": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3"
+ },
+ "0x3e7d1eab13ad0104d2750b8863b489d65364e32d/decimals": {
+  "address": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x3e7d1eab13ad0104d2750b8863b489d65364e32d/description": {
+  "address": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "USDT / USD"
+ },
+ "0x3e7d1eab13ad0104d2750b8863b489d65364e32d/latestAnswer": {
+  "address": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 99887957
+ },
+ "0x3e7d1eab13ad0104d2750b8863b489d65364e32d/latestRoundData": {
+  "address": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   73786976294838206559,
+   99887957,
+   1797519978,
+   1797519995,
+   73786976294838206559
+  ]
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/decimals": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/description": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": null
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/latestAnswer": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": null
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/latestRoundData": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": null
+ },
+ "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1/typeAndVersion": {
+  "address": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "AccessControlledOCR2Aggregator 1.0.0"
+ },
+ "0x4c9edd5852cd905f086c759e8383e09bff1e68b3/decimals": {
+  "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 18
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/decimals": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/description": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "BTC / USD"
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/latestAnswer": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 4466036600000
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/latestRoundData": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   16855,
+   4466036600000,
+   1797550746,
+   1797550787,
+   16855
+  ]
+ },
+ "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b/typeAndVersion": {
+  "address": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "DualAggregator 1.0.0"
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/decimals": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/description": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": null
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/latestAnswer": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": null
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/latestRoundData": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": null
+ },
+ "0xa5e3a55cea42b86560a5215094981c300899199d/typeAndVersion": {
+  "address": "0xa5e3a55cea42b86560a5215094981c300899199d",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "AccessControlledOCR2Aggregator 1.0.0"
+ },
+ "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7/decimals": {
+  "address": "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7/description": {
+  "address": "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "USDC / USD"
+ },
+ "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7/latestAnswer": {
+  "address": "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 99983839
+ },
+ "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7/latestRoundData": {
+  "address": "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   95,
+   99983839,
+   1797519985,
+   1797520007,
+   95
+  ]
+ },
+ "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7/typeAndVersion": {
+  "address": "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "DualAggregator 1.0.0"
+ },
+ "0xdc715c751f1cc129a6b47fedc87d9918a4580502/decimals": {
+  "address": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0xdc715c751f1cc129a6b47fedc87d9918a4580502/description": {
+  "address": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "BTC / USD"
+ },
+ "0xdc715c751f1cc129a6b47fedc87d9918a4580502/latestAnswer": {
+  "address": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 4465317173732
+ },
+ "0xdc715c751f1cc129a6b47fedc87d9918a4580502/latestRoundData": {
+  "address": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   21363,
+   4465317173732,
+   1797550739,
+   1797550787,
+   21363
+  ]
+ },
+ "0xdc715c751f1cc129a6b47fedc87d9918a4580502/typeAndVersion": {
+  "address": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "DualAggregator 1.0.0"
+ }
+}

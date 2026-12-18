@@ -1,0 +1,215 @@
+{
+ "100": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   100
+  ],
+  "output": "address",
+  "value": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa"
+ },
+ "500": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   500
+  ],
+  "output": "address",
+  "value": "0xd340b57aacdd10f96fc1cf10e15921936f41e29c"
+ },
+ "3000": {
+  "address": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+  "function": "getPool(address,address,uint24)",
+  "args": [
+   "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+   "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   3000
+  ],
+  "output": "address",
+  "value": "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebde"
+ },
+ "0xec4031539b851eec918b41fe3e03d7236fec7be8/proxy1": {
+  "address": "0xec4031539b851eec918b41fe3e03d7236fec7be8",
+  "function": "proxy1()",
+  "args": [],
+  "output": "address",
+  "value": "0x3ea363b8ce16a26bff70484883587dcf7e53c27d"
+ },
+ "0xec4031539b851eec918b41fe3e03d7236fec7be8/proxy2": {
+  "address": "0xec4031539b851eec918b41fe3e03d7236fec7be8",
+  "function": "proxy2()",
+  "args": [],
+  "output": "address",
+  "value": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a"
+ },
+ "0x4f67e4d9bd67efa28236013288737d39aef48e79/stETHtoETHPriceFeed": {
+  "address": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+  "function": "stETHtoETHPriceFeed()",
+  "args": [],
+  "output": "address",
+  "value": "0x86392dc19c0b719886221c78ab11eb8cf5c52812"
+ },
+ "0x4f67e4d9bd67efa28236013288737d39aef48e79/wstETH": {
+  "address": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+  "function": "wstETH()",
+  "args": [],
+  "output": "address",
+  "value": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+ },
+ "0xae7ab96520de3a18e5e111b5eaab095312d7fe84/implementation": {
+  "address": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+  "function": "implementation()",
+  "args": [],
+  "output": "address",
+  "value": "0x028271e30a695c0527a0c50ca30603fed004cdb0"
+ },
+ "0x57064F49Ad7123C92560882a45518374ad982e850": {
+  "address": "0x57064f49ad7123c92560882a45518374ad982e85",
+  "function": "coins(uint256)",
+  "args": [
+   0
+  ],
+  "output": "address",
+  "value": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e"
+ },
+ "0x57064F49Ad7123C92560882a45518374ad982e851": {
+  "address": "0x57064f49ad7123c92560882a45518374ad982e85",
+  "function": "coins(uint256)",
+  "args": [
+   1
+  ],
+  "output": "address",
+  "value": "0x9d39a5de30e57443bff2a8307a4256c8797a3497"
+ },
+ "0x4DEcE678ceceb27446b35C672dC7d61F30bAD69E0": {
+  "address": "0x4dece678ceceb27446b35c672dc7d61f30bad69e",
+  "function": "coins(uint256)",
+  "args": [
+   0
+  ],
+  "output": "address",
+  "value": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+ },
+ "0x4DEcE678ceceb27446b35C672dC7d61F30bAD69E1": {
+  "address": "0x4dece678ceceb27446b35c672dc7d61f30bad69e",
+  "function": "coins(uint256)",
+  "args": [
+   1
+  ],
+  "output": "address",
+  "value": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e"
+ },
+ "0x167478921b907422F8E88B43C4Af2B8BEa278d3A0": {
+  "address": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+  "function": "coins(uint256)",
+  "args": [
+   0
+  ],
+  "output": "address",
+  "value": "0x83f20f44975d03b1b09e64809b757c47f942beea"
+ },
+ "0x167478921b907422F8E88B43C4Af2B8BEa278d3A1": {
+  "address": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+  "function": "coins(uint256)",
+  "args": [
+   1
+  ],
+  "output": "address",
+  "value": "0x9d39a5de30e57443bff2a8307a4256c8797a3497"
+ },
+ "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C70": {
+  "address": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+  "function": "coins(uint256)",
+  "args": [
+   0
+  ],
+  "output": "address",
+  "value": "0x6b175474e89094c44da98b954eedeac495271d0f"
+ },
+ "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C71": {
+  "address": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+  "function": "coins(uint256)",
+  "args": [
+   1
+  ],
+  "output": "address",
+  "value": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+ },
+ "asset": {
+  "address": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+  "function": "asset()",
+  "args": [],
+  "output": "address",
+  "value": "0x6b175474e89094c44da98b954eedeac495271d0f"
+ },
+ "conversion": {
+  "address": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+  "function": "convertToAssets(uint256)",
+  "args": [
+   1000000000000000000
+  ],
+  "output": "uint256",
+  "value": 1264086094151945539
+ },
+ "steth": {
+  "address": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+  "function": "stEthPerToken()",
+  "args": [],
+  "output": "uint256",
+  "value": 1252107322482710366
+ },
+ "isSupplyPaused": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "isSupplyPaused()",
+  "args": [],
+  "output": "bool",
+  "value": false
+ },
+ "isWithdrawPaused": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "isWithdrawPaused()",
+  "args": [],
+  "output": "bool",
+  "value": false
+ },
+ "WETH": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getPrice(address)",
+  "args": [
+   "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+  ],
+  "output": "uint256",
+  "value": 143071074643
+ },
+ "WBTC": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getPrice(address)",
+  "args": [
+   "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc"
+  ],
+  "output": "uint256",
+  "value": 4469832641789
+ },
+ "wstETH": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getPrice(address)",
+  "args": [
+   "0xa2699232b341881b1ed85d91592b7c259e029acf"
+  ],
+  "output": "uint256",
+  "value": 179140340195
+ },
+ "USDC": {
+  "address": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+  "function": "getPrice(address)",
+  "args": [
+   "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+  ],
+  "output": "uint256",
+  "value": 99980645
+ }
+}

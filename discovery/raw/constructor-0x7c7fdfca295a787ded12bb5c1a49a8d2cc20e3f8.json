@@ -1,0 +1,87 @@
+{
+ "is_verified": true,
+ "name": "DualAggregator",
+ "constructor_args": "0x000000000000000000000000514910771af9ca656af840dff83e8264ecf986ca000000000000000000000000000000000000000000000000000000000000000100000000000000000000ffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000009db83cef9f68b63989e4e82d65d549e7ff2acda9000000000000000000000000641b698ad1c6e503470520b0eecb472c0589dfe6000000000000000000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000000000000000000000001400000000000000000000000005424384b256154046e9667ddfaaa5e550145215e000000000000000000000000000000000000000000000000000000000000001e00000000000000000000000000000000000000000000000000000000000000140000000000000000000000000000000000000000000000000000000000000009455448202f205553440000000000000000000000000000000000000000000000",
+ "decoded_constructor_args": [
+  [
+   "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+   {
+    "internalType": "contract LinkTokenInterface",
+    "name": "link",
+    "type": "address"
+   }
+  ],
+  [
+   "1",
+   {
+    "internalType": "int192",
+    "name": "minAnswer_",
+    "type": "int192"
+   }
+  ],
+  [
+   "95780971304118053647396689196894323976171195136475135",
+   {
+    "internalType": "int192",
+    "name": "maxAnswer_",
+    "type": "int192"
+   }
+  ],
+  [
+   "0x9db83CEf9f68b63989E4E82D65D549e7fF2aCda9",
+   {
+    "internalType": "contract AccessControllerInterface",
+    "name": "billingAccessController",
+    "type": "address"
+   }
+  ],
+  [
+   "0x641B698aD1C6E503470520B0EeCb472c0589dfE6",
+   {
+    "internalType": "contract AccessControllerInterface",
+    "name": "requesterAccessController",
+    "type": "address"
+   }
+  ],
+  [
+   "8",
+   {
+    "internalType": "uint8",
+    "name": "decimals_",
+    "type": "uint8"
+   }
+  ],
+  [
+   "ETH / USD",
+   {
+    "internalType": "string",
+    "name": "description_",
+    "type": "string"
+   }
+  ],
+  [
+   "0x5424384B256154046E9667dDFaaa5e550145215e",
+   {
+    "internalType": "address",
+    "name": "secondaryProxy_",
+    "type": "address"
+   }
+  ],
+  [
+   "30",
+   {
+    "internalType": "uint32",
+    "name": "cutoffTime_",
+    "type": "uint32"
+   }
+  ],
+  [
+   "20",
+   {
+    "internalType": "uint32",
+    "name": "maxSyncIterations_",
+    "type": "uint32"
+   }
+  ]
+ ]
+}

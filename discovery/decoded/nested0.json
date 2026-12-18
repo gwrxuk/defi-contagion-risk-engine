@@ -1,0 +1,191 @@
+{
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/BASE_FEED_1": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/BASE_FEED_2": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c"
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/BASE_VAULT": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/QUOTE_FEED_1": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/QUOTE_FEED_2": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/QUOTE_VAULT": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/SCALE_FACTOR": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "SCALE_FACTOR()",
+  "args": [],
+  "output": "uint256",
+  "value": 1000000000000000000
+ },
+ "0x09dbf9502d43445b33883837a51d06fc9b9cdec4/price": {
+  "address": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 446949293422985538120000000000000000000
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/BASE_FEED_1": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/BASE_FEED_2": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/BASE_VAULT": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/QUOTE_FEED_1": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/QUOTE_FEED_2": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/QUOTE_VAULT": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/SCALE_FACTOR": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "SCALE_FACTOR()",
+  "args": [],
+  "output": "uint256",
+  "value": 100000000000000000000000000
+ },
+ "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831/price": {
+  "address": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 446603660000000000000000000000000000000
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/BASE_FEED_1": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c"
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/BASE_FEED_2": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/BASE_VAULT": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/QUOTE_FEED_1": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/QUOTE_FEED_2": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/QUOTE_VAULT": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/SCALE_FACTOR": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "SCALE_FACTOR()",
+  "args": [],
+  "output": "uint256",
+  "value": 100000000000000000000000000
+ },
+ "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a/price": {
+  "address": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 446569718094000000000000000000000000000
+ }
+}

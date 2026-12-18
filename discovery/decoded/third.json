@@ -1,0 +1,46 @@
+{
+ "z10000": {
+  "address": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   0,
+   1,
+   12639435179657572348673
+  ],
+  "output": "uint256",
+  "value": 12637522372
+ },
+ "z20000": {
+  "address": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   0,
+   1,
+   25277808512555019631280
+  ],
+  "output": "uint256",
+  "value": 25273963603
+ },
+ "z100000": {
+  "address": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   0,
+   1,
+   126343113661597247919766
+  ],
+  "output": "uint256",
+  "value": 126323118468
+ },
+ "z200000": {
+  "address": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   0,
+   1,
+   252472954273075327194023
+  ],
+  "output": "uint256",
+  "value": 252431057986
+ }
+}

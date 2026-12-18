@@ -1,0 +1,82 @@
+{
+ "10000": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    10000000000000000000000,
+    500,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   0,
+   4295128740,
+   6,
+   5127821
+  ]
+ },
+ "20000": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    20000000000000000000000,
+    500,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   0,
+   4295128740,
+   6,
+   3735321
+  ]
+ },
+ "100000": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    100000000000000000000000,
+    500,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   0,
+   4295128740,
+   6,
+   3735321
+  ]
+ },
+ "200000": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+    "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    200000000000000000000000,
+    500,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   0,
+   4295128740,
+   6,
+   3735321
+  ]
+ }
+}

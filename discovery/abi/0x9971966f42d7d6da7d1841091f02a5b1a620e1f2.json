@@ -1,0 +1,149 @@
+{
+ "url": "https://eth.blockscout.com/api/v2/smart-contracts/0x9971966f42d7d6da7d1841091f02a5b1a620e1f2",
+ "name": "AssetList",
+ "abi": [
+  {
+   "inputs": [
+    {
+     "components": [
+      {
+       "internalType": "address",
+       "name": "asset",
+       "type": "address"
+      },
+      {
+       "internalType": "address",
+       "name": "priceFeed",
+       "type": "address"
+      },
+      {
+       "internalType": "uint8",
+       "name": "decimals",
+       "type": "uint8"
+      },
+      {
+       "internalType": "uint64",
+       "name": "borrowCollateralFactor",
+       "type": "uint64"
+      },
+      {
+       "internalType": "uint64",
+       "name": "liquidateCollateralFactor",
+       "type": "uint64"
+      },
+      {
+       "internalType": "uint64",
+       "name": "liquidationFactor",
+       "type": "uint64"
+      },
+      {
+       "internalType": "uint128",
+       "name": "supplyCap",
+       "type": "uint128"
+      }
+     ],
+     "internalType": "struct CometConfiguration.AssetConfig[]",
+     "name": "assetConfigs",
+     "type": "tuple[]"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "constructor"
+  },
+  {
+   "inputs": [],
+   "name": "BadAsset",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "BadDecimals",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "BorrowCFTooLarge",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "LiquidateCFTooLarge",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint8",
+     "name": "i",
+     "type": "uint8"
+    }
+   ],
+   "name": "getAssetInfo",
+   "outputs": [
+    {
+     "components": [
+      {
+       "internalType": "uint8",
+       "name": "offset",
+       "type": "uint8"
+      },
+      {
+       "internalType": "address",
+       "name": "asset",
+       "type": "address"
+      },
+      {
+       "internalType": "address",
+       "name": "priceFeed",
+       "type": "address"
+      },
+      {
+       "internalType": "uint64",
+       "name": "scale",
+       "type": "uint64"
+      },
+      {
+       "internalType": "uint64",
+       "name": "borrowCollateralFactor",
+       "type": "uint64"
+      },
+      {
+       "internalType": "uint64",
+       "name": "liquidateCollateralFactor",
+       "type": "uint64"
+      },
+      {
+       "internalType": "uint64",
+       "name": "liquidationFactor",
+       "type": "uint64"
+      },
+      {
+       "internalType": "uint128",
+       "name": "supplyCap",
+       "type": "uint128"
+      }
+     ],
+     "internalType": "struct CometCore.AssetInfo",
+     "name": "",
+     "type": "tuple"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "numAssets",
+   "outputs": [
+    {
+     "internalType": "uint8",
+     "name": "",
+     "type": "uint8"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  }
+ ],
+ "match": "verified"
+}

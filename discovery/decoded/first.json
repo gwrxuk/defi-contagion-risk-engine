@@ -1,0 +1,254 @@
+{
+ "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daatoken0": {
+  "address": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+  "function": "token0()",
+  "args": [],
+  "output": "address",
+  "value": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+ },
+ "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daatoken1": {
+  "address": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+  "function": "token1()",
+  "args": [],
+  "output": "address",
+  "value": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+ },
+ "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daafee": {
+  "address": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+  "function": "fee()",
+  "args": [],
+  "output": "uint24",
+  "value": 100
+ },
+ "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daafactory": {
+  "address": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+  "function": "factory()",
+  "args": [],
+  "output": "address",
+  "value": "0x1f98431c8ad98523631ae4a59f267346ea31f984"
+ },
+ "0xd340b57aacdd10f96fc1cf10e15921936f41e29ctoken0": {
+  "address": "0xd340b57aacdd10f96fc1cf10e15921936f41e29c",
+  "function": "token0()",
+  "args": [],
+  "output": "address",
+  "value": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+ },
+ "0xd340b57aacdd10f96fc1cf10e15921936f41e29ctoken1": {
+  "address": "0xd340b57aacdd10f96fc1cf10e15921936f41e29c",
+  "function": "token1()",
+  "args": [],
+  "output": "address",
+  "value": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+ },
+ "0xd340b57aacdd10f96fc1cf10e15921936f41e29cfee": {
+  "address": "0xd340b57aacdd10f96fc1cf10e15921936f41e29c",
+  "function": "fee()",
+  "args": [],
+  "output": "uint24",
+  "value": 500
+ },
+ "0xd340b57aacdd10f96fc1cf10e15921936f41e29cfactory": {
+  "address": "0xd340b57aacdd10f96fc1cf10e15921936f41e29c",
+  "function": "factory()",
+  "args": [],
+  "output": "address",
+  "value": "0x1f98431c8ad98523631ae4a59f267346ea31f984"
+ },
+ "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebdetoken0": {
+  "address": "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebde",
+  "function": "token0()",
+  "args": [],
+  "output": "address",
+  "value": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+ },
+ "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebdetoken1": {
+  "address": "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebde",
+  "function": "token1()",
+  "args": [],
+  "output": "address",
+  "value": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+ },
+ "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebdefee": {
+  "address": "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebde",
+  "function": "fee()",
+  "args": [],
+  "output": "uint24",
+  "value": 3000
+ },
+ "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebdefactory": {
+  "address": "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebde",
+  "function": "factory()",
+  "args": [],
+  "output": "address",
+  "value": "0x1f98431c8ad98523631ae4a59f267346ea31f984"
+ },
+ "w10": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    10000000000000000000,
+    100,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   12509176439731236861,
+   88616609091189596447725253015,
+   1,
+   77615
+  ]
+ },
+ "w20": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    20000000000000000000,
+    100,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   25018291713391369815,
+   88616392437046185253536166957,
+   1,
+   73917
+  ]
+ },
+ "w100": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    100000000000000000000,
+    100,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   125089011977946669578,
+   88614659242035574823991130019,
+   1,
+   73947
+  ]
+ },
+ "w200": {
+  "address": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+  "function": "quoteExactInputSingle((address,address,uint256,uint24,uint160))",
+  "args": [
+   [
+    "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+    "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    200000000000000000000,
+    100,
+    0
+   ]
+  ],
+  "output": "(uint256,uint160,uint32,uint256)",
+  "value": [
+   250171899260210293371,
+   88612449267883457228609921913,
+   1,
+   111703
+  ]
+ },
+ "x10000": {
+  "address": "0x57064f49ad7123c92560882a45518374ad982e85",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   10000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 12673881105240342032200
+ },
+ "z10000": {
+  "address": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   10000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 10672319865992922374304
+ },
+ "x20000": {
+  "address": "0x57064f49ad7123c92560882a45518374ad982e85",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   20000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 25340210041782975089723
+ },
+ "z20000": {
+  "address": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   20000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 21343743143798821823391
+ },
+ "x100000": {
+  "address": "0x57064f49ad7123c92560882a45518374ad982e85",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   100000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 126538773384144848020920
+ },
+ "z100000": {
+  "address": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   100000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 106679934878118205638149
+ },
+ "x200000": {
+  "address": "0x57064f49ad7123c92560882a45518374ad982e85",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   200000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 252861877946755641778936
+ },
+ "z200000": {
+  "address": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+  "function": "get_dy(int128,int128,uint256)",
+  "args": [
+   1,
+   0,
+   200000000000000000000000
+  ],
+  "output": "uint256",
+  "value": 213179789066133186873844
+ }
+}

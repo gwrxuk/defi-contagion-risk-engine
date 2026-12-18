@@ -1,0 +1,523 @@
+{
+ "url": "https://eth.blockscout.com/api/v2/smart-contracts/0x8cf42b08ad13761345531b839487aa4d113955d9",
+ "name": "PriceOracle",
+ "abi": [
+  {
+   "inputs": [
+    {
+     "components": [
+      {
+       "internalType": "uint8",
+       "name": "underlyingAssetDecimals",
+       "type": "uint8"
+      },
+      {
+       "internalType": "address",
+       "name": "cToken",
+       "type": "address"
+      },
+      {
+       "internalType": "address",
+       "name": "priceFeed",
+       "type": "address"
+      },
+      {
+       "internalType": "uint256",
+       "name": "fixedPrice",
+       "type": "uint256"
+      }
+     ],
+     "internalType": "struct PriceOracle.LoadConfig[]",
+     "name": "configs",
+     "type": "tuple[]"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "constructor"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    }
+   ],
+   "name": "ConfigNotFound",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    }
+   ],
+   "name": "DuplicateConfig",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint16",
+     "name": "decimals",
+     "type": "uint16"
+    }
+   ],
+   "name": "FormattingDecimalsTooHigh",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "fixedPrice",
+     "type": "uint256"
+    }
+   ],
+   "name": "InvalidFixedPrice",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "priceFeed",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "fixedPrice",
+     "type": "uint256"
+    }
+   ],
+   "name": "InvalidPriceConfigs",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "priceFeed",
+     "type": "address"
+    }
+   ],
+   "name": "InvalidPriceFeed",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint8",
+     "name": "underlyingAssetDecimals",
+     "type": "uint8"
+    }
+   ],
+   "name": "InvalidUnderlyingAssetDecimals",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "MissingCTokenAddress",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "existingFixedPrice",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256",
+     "name": "newFixedPrice",
+     "type": "uint256"
+    }
+   ],
+   "name": "UnchangedFixedPrice",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "internalType": "address",
+     "name": "existingPriceFeed",
+     "type": "address"
+    },
+    {
+     "internalType": "address",
+     "name": "newPriceFeed",
+     "type": "address"
+    }
+   ],
+   "name": "UnchangedPriceFeed",
+   "type": "error"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferStarted",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferred",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint8",
+     "name": "underlyingAssetDecimals",
+     "type": "uint8"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "priceFeed",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "fixedPrice",
+     "type": "uint256"
+    }
+   ],
+   "name": "PriceOracleAssetAdded",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "oldFixedPrice",
+     "type": "uint256"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "newFixedPrice",
+     "type": "uint256"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "oldPriceFeed",
+     "type": "address"
+    }
+   ],
+   "name": "PriceOracleAssetFixedPriceUpdated",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "oldPriceFeed",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "newPriceFeed",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "oldFixedPrice",
+     "type": "uint256"
+    }
+   ],
+   "name": "PriceOracleAssetPriceFeedUpdated",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint8",
+     "name": "underlyingAssetDecimals",
+     "type": "uint8"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "priceFeed",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "fixedPrice",
+     "type": "uint256"
+    }
+   ],
+   "name": "PriceOracleAssetRemoved",
+   "type": "event"
+  },
+  {
+   "inputs": [],
+   "name": "acceptOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "components": [
+      {
+       "internalType": "uint8",
+       "name": "underlyingAssetDecimals",
+       "type": "uint8"
+      },
+      {
+       "internalType": "address",
+       "name": "cToken",
+       "type": "address"
+      },
+      {
+       "internalType": "address",
+       "name": "priceFeed",
+       "type": "address"
+      },
+      {
+       "internalType": "uint256",
+       "name": "fixedPrice",
+       "type": "uint256"
+      }
+     ],
+     "internalType": "struct PriceOracle.LoadConfig",
+     "name": "config",
+     "type": "tuple"
+    }
+   ],
+   "name": "addConfig",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    }
+   ],
+   "name": "getConfig",
+   "outputs": [
+    {
+     "components": [
+      {
+       "internalType": "uint8",
+       "name": "underlyingAssetDecimals",
+       "type": "uint8"
+      },
+      {
+       "internalType": "address",
+       "name": "priceFeed",
+       "type": "address"
+      },
+      {
+       "internalType": "uint256",
+       "name": "fixedPrice",
+       "type": "uint256"
+      }
+     ],
+     "internalType": "struct PriceOracle.TokenConfig",
+     "name": "",
+     "type": "tuple"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    }
+   ],
+   "name": "getUnderlyingPrice",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "owner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "pendingOwner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    }
+   ],
+   "name": "removeConfig",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "renounceOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "transferOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "fixedPrice",
+     "type": "uint256"
+    }
+   ],
+   "name": "updateConfigFixedPrice",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "cToken",
+     "type": "address"
+    },
+    {
+     "internalType": "address",
+     "name": "priceFeed",
+     "type": "address"
+    }
+   ],
+   "name": "updateConfigPriceFeed",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  }
+ ],
+ "match": "verified"
+}

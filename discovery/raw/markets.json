@@ -1,0 +1,157 @@
+{
+ "query": "{markets(first:100,where:{chainId_in:[1],collateralAssetAddress_in:[\"0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2\", \"0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599\", \"0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0\", \"0x9D39A5DE30e57443BfF2A8307A4256c8797A3497\"],loanAssetAddress_in:[\"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\"]}){items{marketId creationBlockNumber}}}",
+ "response": {
+  "data": {
+   "markets": {
+    "items": [
+     {
+      "marketId": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "creationBlockNumber": 19025162
+     },
+     {
+      "marketId": "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65",
+      "creationBlockNumber": 23886665
+     },
+     {
+      "marketId": "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6",
+      "creationBlockNumber": 26140629
+     },
+     {
+      "marketId": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "creationBlockNumber": 24895199
+     },
+     {
+      "marketId": "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea",
+      "creationBlockNumber": 24864852
+     },
+     {
+      "marketId": "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc",
+      "creationBlockNumber": 18925910
+     },
+     {
+      "marketId": "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c",
+      "creationBlockNumber": 26107348
+     },
+     {
+      "marketId": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "creationBlockNumber": 25301516
+     },
+     {
+      "marketId": "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194",
+      "creationBlockNumber": 24863133
+     },
+     {
+      "marketId": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "creationBlockNumber": 24368919
+     },
+     {
+      "marketId": "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57",
+      "creationBlockNumber": 26454290
+     },
+     {
+      "marketId": "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759",
+      "creationBlockNumber": 24893636
+     },
+     {
+      "marketId": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "creationBlockNumber": 21213874
+     },
+     {
+      "marketId": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "creationBlockNumber": 24986107
+     },
+     {
+      "marketId": "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8",
+      "creationBlockNumber": 24892521
+     },
+     {
+      "marketId": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "creationBlockNumber": 19025158
+     },
+     {
+      "marketId": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "creationBlockNumber": 24888132
+     },
+     {
+      "marketId": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "creationBlockNumber": 24986093
+     },
+     {
+      "marketId": "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f",
+      "creationBlockNumber": 26422391
+     },
+     {
+      "marketId": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "creationBlockNumber": 22779447
+     },
+     {
+      "marketId": "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2",
+      "creationBlockNumber": 22533791
+     },
+     {
+      "marketId": "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095",
+      "creationBlockNumber": 25299734
+     },
+     {
+      "marketId": "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724",
+      "creationBlockNumber": 21912608
+     },
+     {
+      "marketId": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "creationBlockNumber": 19025154
+     },
+     {
+      "marketId": "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e",
+      "creationBlockNumber": 25330428
+     },
+     {
+      "marketId": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "creationBlockNumber": 24919471
+     }
+    ]
+   }
+  },
+  "extensions": {
+   "complexity": 3500,
+   "maximumComplexity": 1000000,
+   "warnings": [
+    {
+     "type": "DEPRECATED_FIELD",
+     "field": "Query.markets",
+     "path": "markets",
+     "message": "GraphQL API retirement",
+     "replacement": "N/A",
+     "deprecatedAt": "2026-11-19",
+     "removalAt": "2027-01-31"
+    },
+    {
+     "type": "DEPRECATED_FIELD",
+     "field": "PaginatedMarkets.items",
+     "path": "markets.items",
+     "message": "GraphQL API retirement",
+     "replacement": "N/A",
+     "deprecatedAt": "2026-11-19",
+     "removalAt": "2027-01-31"
+    },
+    {
+     "type": "DEPRECATED_FIELD",
+     "field": "Market.marketId",
+     "path": "markets.items.marketId",
+     "message": "GraphQL API retirement",
+     "replacement": "GET /v0/blue/markets/{market-selector}",
+     "deprecatedAt": "2026-11-19",
+     "removalAt": "2027-01-31"
+    },
+    {
+     "type": "DEPRECATED_FIELD",
+     "field": "Market.creationBlockNumber",
+     "path": "markets.items.creationBlockNumber",
+     "message": "GraphQL API retirement",
+     "replacement": "GET /v0/blue/markets/{market-selector}",
+     "deprecatedAt": "2026-11-19",
+     "removalAt": "2027-01-31"
+    }
+   ]
+  }
+ }
+}

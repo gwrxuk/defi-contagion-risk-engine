@@ -1,0 +1,5377 @@
+{
+  "crossCheck": {
+    "com": "roots",
+    "params": "roots",
+    "morpho": "layer0-0",
+    "price": "layer0-0",
+    "0x5147ea642caef7bd9c1265aadca78f997abb9649": "layer0-0",
+    "0x5147ea642caef7bd9c1265aadca78f997abb9649answer": "layer0-0",
+    "0x5424384b256154046e9667ddfaaa5e550145215e": "layer0-0",
+    "0x5424384b256154046e9667ddfaaa5e550145215eanswer": "layer0-70",
+    "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419": "layer0-70",
+    "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419answer": "layer0-70",
+    "0xc0053f3fbccd593758258334dfce24c2a9a673ad": "layer0-140",
+    "0xc0053f3fbccd593758258334dfce24c2a9a673adanswer": "layer0-140",
+    "0xd82562bb17557231cd871e1b2525f3ab8d63d409": "layer0-140",
+    "0xd82562bb17557231cd871e1b2525f3ab8d63d409answer": "layer0-140",
+    "500-100": "dex-WETH500-5",
+    "500-200": "dex-WETH500-15",
+    "3000-100": "dex-WETH3000-5",
+    "3000-200": "dex-WETH3000-15"
+  },
+  "chain": 1,
+  "block": 26653421,
+  "hash": "0xd1593348004bd4f69296b8117d55f1c89b3ad42ce3dcc50668ef00f19a3d1f01",
+  "utc": "2026-12-17T23:42:35+00:00",
+  "markets": [
+    {
+      "id": "Aave:WETH",
+      "protocol": "Aave V3",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x5424384b256154046e9667ddfaaa5e550145215e",
+      "debtOracle": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "threshold": "0.84",
+      "screened": true,
+      "pricing": [
+        "0x5424384b256154046e9667ddfaaa5e550145215e",
+        "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8"
+      ],
+      "debtPricing": [
+        "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+        "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+        "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "mode": 0,
+      "marketContract": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2"
+    },
+    {
+      "id": "Comet:WETH",
+      "protocol": "Compound III",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+      "debtOracle": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "threshold": "0.88",
+      "screened": true,
+      "pricing": [
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "borrowFactor": "0.825",
+      "collateralUnits": "80191.426475147334006439",
+      "marketContract": "0xc3d688b66703497daa19211eedff47f25384cdc3"
+    },
+    {
+      "id": "Aave:WBTC",
+      "protocol": "Aave V3",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xdaa4b74c6bac4e25188e64ebc68db5050b690cac",
+      "debtOracle": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "threshold": "0.85",
+      "screened": true,
+      "pricing": [
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a",
+        "0xdaa4b74c6bac4e25188e64ebc68db5050b690cac",
+        "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "debtPricing": [
+        "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+        "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+        "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b"
+      ],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "mode": 0,
+      "marketContract": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2"
+    },
+    {
+      "id": "Comet:WBTC",
+      "protocol": "Compound III",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+      "debtOracle": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "threshold": "0.85",
+      "screened": true,
+      "pricing": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "borrowFactor": "0.8",
+      "collateralUnits": "3634.28917611",
+      "marketContract": "0xc3d688b66703497daa19211eedff47f25384cdc3"
+    },
+    {
+      "id": "Aave:wstETH",
+      "protocol": "Aave V3",
+      "symbol": "wstETH",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xe1d97bf61901b075e9626c8a2340a7de385861ef",
+      "debtOracle": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "threshold": "0.82",
+      "screened": true,
+      "pricing": [
+        "0x5424384b256154046e9667ddfaaa5e550145215e",
+        "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+        "0xe1d97bf61901b075e9626c8a2340a7de385861ef"
+      ],
+      "debtPricing": [
+        "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+        "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+        "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b"
+      ],
+      "exits": [
+        "via WETH"
+      ],
+      "mode": 0,
+      "marketContract": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2"
+    },
+    {
+      "id": "Comet:wstETH",
+      "protocol": "Compound III",
+      "symbol": "wstETH",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xa2699232b341881b1ed85d91592b7c259e029acf",
+      "debtOracle": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xa2699232b341881b1ed85d91592b7c259e029acf",
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "via WETH"
+      ],
+      "borrowFactor": "0.82",
+      "collateralUnits": "29680.838675648952541739",
+      "marketContract": "0xc3d688b66703497daa19211eedff47f25384cdc3"
+    },
+    {
+      "id": "Aave:sUSDe",
+      "protocol": "Aave V3",
+      "symbol": "sUSDe",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
+      "debtOracle": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "threshold": "0.92",
+      "screened": true,
+      "pricing": [
+        "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+        "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
+        "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+        "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+        "0xc26d4a1c46d884cff6de9800b6ae7a8cf48b4ff8"
+      ],
+      "debtPricing": [
+        "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+        "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+        "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b"
+      ],
+      "exits": [
+        "via crvUSD",
+        "via sDAI"
+      ],
+      "mode": 2,
+      "marketContract": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2"
+    },
+    {
+      "id": "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5",
+      "protocol": "Compound V2",
+      "symbol": "ETH",
+      "collateral": null,
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+      "debtOracle": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "threshold": "0.825",
+      "screened": false,
+      "pricing": [
+        "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "0x7d4e742018fb52e48b08be73d041c18b21de6fb5"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [],
+      "borrowPaused": true,
+      "mintPaused": true,
+      "marketContract": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b"
+    },
+    {
+      "id": "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+      "protocol": "Compound V2",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+      "debtOracle": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "threshold": "0.6",
+      "screened": false,
+      "pricing": [
+        "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+        "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "borrowPaused": true,
+      "mintPaused": true,
+      "marketContract": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b"
+    },
+    {
+      "id": "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+      "protocol": "Compound V2",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+      "debtOracle": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "threshold": "0.69",
+      "screened": false,
+      "pricing": [
+        "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+        "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "borrowPaused": true,
+      "mintPaused": true,
+      "marketContract": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b"
+    },
+    {
+      "id": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "protocol": "Morpho Blue",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+        "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "244774.110832",
+      "mark": "44660.366",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+      "debtOracle": null,
+      "threshold": "0.625",
+      "screened": false,
+      "pricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+        "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0",
+      "mark": "1430.554749941851245308529465",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "protocol": "Morpho Blue",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+        "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "71428202.998702",
+      "mark": "44703.58172054056443824702271",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xae4750d0813b5e37a51f7629beedd72af1f9ca35",
+      "debtOracle": null,
+      "threshold": "0.385",
+      "screened": false,
+      "pricing": [
+        "0xae4750d0813b5e37a51f7629beedd72af1f9ca35"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0",
+      "mark": "1000000000000",
+      "resolved": false,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+      "debtOracle": null,
+      "threshold": "0.77",
+      "screened": false,
+      "pricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+        "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0",
+      "mark": "1430.554749941851245308529465",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2",
+      "protocol": "Morpho Blue",
+      "symbol": "wstETH",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x167d283acac1b9ff39466a75aa82902f340f1f4d",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x167d283acac1b9ff39466a75aa82902f340f1f4d",
+        "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+        "0x3ea363b8ce16a26bff70484883587dcf7e53c27d",
+        "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+        "0xec4031539b851eec918b41fe3e03d7236fec7be8"
+      ],
+      "debtPricing": [
+        "0x4c7a561d15001c6ee5e05996591419b11962fa1a"
+      ],
+      "exits": [
+        "via WETH"
+      ],
+      "debtUSDC": "156336.807543",
+      "mark": "1803.911592103241326860120882",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "protocol": "Morpho Blue",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+        "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+        "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526"
+      ],
+      "debtPricing": [
+        "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874"
+      ],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0.000413",
+      "mark": "45415.94908952596129431362037",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f",
+      "protocol": "Morpho Blue",
+      "symbol": "wstETH",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x4dba941060e6aea542c07efb855e81cc34ffb1fc",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": false,
+      "pricing": [
+        "0x4dba941060e6aea542c07efb855e81cc34ffb1fc"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "via WETH"
+      ],
+      "debtUSDC": "0",
+      "mark": "1209.3448283014115591687652",
+      "resolved": false,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "protocol": "Morpho Blue",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+      "debtOracle": null,
+      "threshold": "0.965",
+      "screened": true,
+      "pricing": [
+        "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+        "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+        "0xf4030086522a5beea4988f8ca5b36dbc97bee88c"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0.91",
+      "mark": "44656.9718094",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "protocol": "Morpho Blue",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+        "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0.91",
+      "mark": "44660.366",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xdc6fd5831277c693b1054e19e94047cb37c77615",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+        "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+        "0xdc6fd5831277c693b1054e19e94047cb37c77615"
+      ],
+      "debtPricing": [
+        "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+        "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "12254.440928",
+      "mark": "1434.130668861000857635735661",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8",
+      "protocol": "Morpho Blue",
+      "symbol": "wstETH",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0x86392dc19c0b719886221c78ab11eb8cf5c52812",
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+        "0xc9c8efa84eab332d1950e5ba0a913b090775825c",
+        "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "via WETH"
+      ],
+      "debtUSDC": "42490244.73794",
+      "mark": "1789.6481881568390793",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+      "debtOracle": null,
+      "threshold": "0.945",
+      "screened": true,
+      "pricing": [
+        "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+        "0x7d4e742018fb52e48b08be73d041c18b21de6fb5"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0.91",
+      "mark": "1430.27786607",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "protocol": "Morpho Blue",
+      "symbol": "sUSDe",
+      "collateral": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+      "debtOracle": null,
+      "threshold": "0.915",
+      "screened": true,
+      "pricing": [
+        "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+        "0x9d39a5de30e57443bff2a8307a4256c8797a3497"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "via crvUSD",
+        "via sDAI"
+      ],
+      "debtUSDC": "8623.634305",
+      "mark": "1.264086094151945539",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759",
+      "protocol": "Morpho Blue",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": false,
+      "pricing": [
+        "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0",
+      "mark": "44660.366",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xa22851b7ef9e5432e3f0b9448a9b032cad7b4123",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": false,
+      "pricing": [
+        "0xa22851b7ef9e5432e3f0b9448a9b032cad7b4123"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0",
+      "mark": "0",
+      "resolved": false,
+      "irm": "0x0000000000000000000000000000000000000000",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x0f948cba8231db7898ef36a4212581ad7b1b4580",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x0f948cba8231db7898ef36a4212581ad7b1b4580",
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "9435997.218309",
+      "mark": "1430.71074643",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": false,
+      "pricing": [
+        "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+        "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0",
+      "mark": "447035817205405.6443824702271",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+      "debtOracle": null,
+      "threshold": "0.625",
+      "screened": true,
+      "pricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+        "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0.035491",
+      "mark": "1430.554749941851245308529465",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xe37e2c0d6c28f67e999fc27d6c4c3955700f0b02",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": false,
+      "pricing": [
+        "0xe37e2c0d6c28f67e999fc27d6c4c3955700f0b02"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "1000",
+      "mark": "100000000000000",
+      "resolved": false,
+      "irm": "0x0000000000000000000000000000000000000000",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc",
+      "protocol": "Morpho Blue",
+      "symbol": "wstETH",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x48f7e36eb6b826b2df4b2e630b62cd25e89e40e2",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+        "0x48f7e36eb6b826b2df4b2e630b62cd25e89e40e2",
+        "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0x86392dc19c0b719886221c78ab11eb8cf5c52812",
+        "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+        "0xc9c8efa84eab332d1950e5ba0a913b090775825c"
+      ],
+      "debtPricing": [
+        "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+        "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4"
+      ],
+      "exits": [
+        "via WETH"
+      ],
+      "debtUSDC": "26377386.406434",
+      "mark": "1793.926102471489871909826418",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea",
+      "protocol": "Morpho Blue",
+      "symbol": "wstETH",
+      "collateral": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": false,
+      "pricing": [
+        "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+        "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "debtPricing": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "exits": [
+        "via WETH"
+      ],
+      "debtUSDC": "0",
+      "mark": "447035817205405.6443824702271",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "protocol": "Morpho Blue",
+      "symbol": "WBTC",
+      "collateral": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": true,
+      "pricing": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0.91",
+      "mark": "44660.366",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+      "debtOracle": null,
+      "threshold": "0.915",
+      "screened": false,
+      "pricing": [
+        "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "101985485.783584",
+      "mark": "4718265000000",
+      "resolved": false,
+      "irm": "0x0000000000000000000000000000000000000000",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xe234cadd30ee0df63a093fe541bd1c4f48c99629",
+      "debtOracle": null,
+      "threshold": "0.86",
+      "screened": false,
+      "pricing": [
+        "0xe234cadd30ee0df63a093fe541bd1c4f48c99629"
+      ],
+      "debtPricing": [],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0",
+      "mark": "1430277866070000",
+      "resolved": false,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    },
+    {
+      "id": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "protocol": "Morpho Blue",
+      "symbol": "WETH",
+      "collateral": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "loan": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "oracle": "0xdc6fd5831277c693b1054e19e94047cb37c77615",
+      "debtOracle": null,
+      "threshold": "0.915",
+      "screened": true,
+      "pricing": [
+        "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+        "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+        "0xdc6fd5831277c693b1054e19e94047cb37c77615"
+      ],
+      "debtPricing": [
+        "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+        "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4"
+      ],
+      "exits": [
+        "Uni 100",
+        "Uni 500",
+        "Uni 3000",
+        "Uni 10000"
+      ],
+      "debtUSDC": "0.015163",
+      "mark": "1434.130668861000857635735661",
+      "resolved": true,
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+      "marketContract": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+    }
+  ],
+  "nodes": {
+    "0x026babd2ae9379525030fc2574e39bc156c10583": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x028271e30a695c0527a0c50ca30603fed004cdb0": {
+      "contract": "Lido",
+      "reads": {}
+    },
+    "0x041171993284df560249b57358f931d9eb7b925d": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x09dbf9502d43445b33883837a51d06fc9b9cdec4": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+        "BASE_FEED_2": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 1000000000000000000,
+        "price": 446949293422985538120000000000000000000
+      }
+    },
+    "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x0b07565a8ef48170e15918b251ebd95109b23255": {
+      "contract": "CometWithExtendedAssetList",
+      "reads": {}
+    },
+    "0x0f948cba8231db7898ef36a4212581ad7b1b4580": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 10000000000000000,
+        "price": 1430710746430000000000000000
+      }
+    },
+    "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x12392f67bdf24fae0af363c24ac620a2f67dad86": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x158079ee67fce2f58472a96584a73c7ab9ac95c1": {
+      "contract": "CErc20",
+      "reads": {}
+    },
+    "0x167478921b907422f8e88b43c4af2b8bea278d3a": {
+      "contract": "CurveStableSwapNG",
+      "reads": {}
+    },
+    "0x167d283acac1b9ff39466a75aa82902f340f1f4d": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0xec4031539b851eec918b41fe3e03d7236fec7be8",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 1000000000000000000000000,
+        "price": 1803911592103241326860120882
+      }
+    },
+    "0x173821f6ad4c5324cd35753a9fd12d92f2eaab29": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x1f98431c8ad98523631ae4a59f267346ea31f984": {
+      "contract": "UniswapV3Factory",
+      "reads": {}
+    },
+    "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
+      "contract": "WBTC",
+      "reads": {}
+    },
+    "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe": {
+      "contract": "AccessControlledOCR2Aggregator",
+      "reads": {
+        "decimals": 18,
+        "typeAndVersion": "AccessControlledOCR2Aggregator 1.0.0"
+      }
+    },
+    "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf": {
+      "contract": null,
+      "reads": {
+        "primaryOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "backupOracle": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+        "currentOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "isPrimary": true,
+        "isBackup": false,
+        "price": 446603660000000000000000000000000000000
+      }
+    },
+    "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874": {
+      "contract": "ERC1967Proxy",
+      "reads": {
+        "api3ServerV1": "0x709944a48caf83535e43471680fda4905fb3920a",
+        "api3ServerV1OevExtension": "0x2e787629c3b7545271240a87197108823ce8303b",
+        "dappId": 17365895289527114663535864735618425419649114899813330533457675828227311300257,
+        "dapiName": 38593711566007035851484234020501317129214951680389207057533527536832249593856,
+        "latestAnswer": 999787980000000000,
+        "dataFeedId": "0x2926425422ec39ffb10edcf50313616225ad1d6f49f4b255769809bc18bd2cb8"
+      }
+    },
+    "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x2e787629c3b7545271240a87197108823ce8303b": {
+      "contract": "Api3ServerV1OevExtension",
+      "reads": {}
+    },
+    "0x2f39d218133afab8f2b819b1066c7e434ad94e9e": {
+      "contract": "PoolAddressesProvider",
+      "reads": {}
+    },
+    "0x35a18000230da775cac24873d00ff85bccded550": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a": {
+      "contract": "ERC1967Proxy",
+      "reads": {
+        "api3ServerV1": "0x709944a48caf83535e43471680fda4905fb3920a",
+        "api3ServerV1OevExtension": "0x2e787629c3b7545271240a87197108823ce8303b",
+        "dappId": 97381820396112656280419316871158196729529109392117797943603702394619445769965,
+        "dapiName": 31358499907527025641295915200993595671733733311681715784043293642848928268288,
+        "latestAnswer": 1440395000000000000000,
+        "dataFeedId": "0xfc50d213606d75457831984ee4507b4dcd4d789bf849ac3316355652340ed41e"
+      }
+    },
+    "0x39aa39c021dfbae8fac545936693ac917d5e7563": {
+      "contract": "CErc20",
+      "reads": {}
+    },
+    "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b": {
+      "contract": "Unitroller",
+      "reads": {}
+    },
+    "0x3e7d1eab13ad0104d2750b8863b489d65364e32d": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+        "decimals": 8,
+        "description": "USDT / USD",
+        "latestAnswer": 99887957,
+        "latestRoundData": [
+          73786976294838206559,
+          99887957,
+          1797519978,
+          1797519995,
+          73786976294838206559
+        ]
+      }
+    },
+    "0x3ea363b8ce16a26bff70484883587dcf7e53c27d": {
+      "contract": "WstETHApi3ReaderProxyV1",
+      "reads": {
+        "WST_ETH": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+      }
+    },
+    "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b": {
+      "contract": "PriceCapAdapterStable",
+      "reads": {
+        "ASSET_TO_USD_AGGREGATOR": "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b",
+        "decimals": 8,
+        "description": "Capped USDC / USD",
+        "isCapped": false,
+        "latestAnswer": 99983839
+      }
+    },
+    "0x4295fe69b3e978eb511e4558b4407ad871612fcb": {
+      "contract": "PoolInstance",
+      "reads": {}
+    },
+    "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec": {
+      "contract": "SUSDePriceCapAdapter",
+      "reads": {
+        "BASE_TO_USD_AGGREGATOR": "0xc26d4a1c46d884cff6de9800b6ae7a8cf48b4ff8",
+        "RATIO_PROVIDER": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+        "decimals": 8,
+        "description": "Capped sUSDe / USDT / USD",
+        "getMaxRatioGrowthPerSecond": 4455412014,
+        "getRatio": 1264086094151945539,
+        "getSnapshotRatio": 1257886063370484119,
+        "getSnapshotTimestamp": 1794499067,
+        "isCapped": false,
+        "latestAnswer": 126266977
+      }
+    },
+    "0x45939657d1ca34a8fa39a924b71d28fe8431e581": {
+      "contract": "WBTCPriceFeed",
+      "reads": {
+        "BTCToUSDPriceFeed": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "WBTCToBTCPriceFeed": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+        "decimals": 8,
+        "description": "Custom price feed for WBTC / USD",
+        "latestRoundData": [
+          129127208515966889309,
+          4469492934229,
+          1797550739,
+          1797550763,
+          129127208515966889309
+        ]
+      }
+    },
+    "0x4622df6fb2d9bee0dcdacf545acdb6a2b2f4f863": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x48f7e36eb6b826b2df4b2e630b62cd25e89e40e2": {
+      "contract": "ChainlinkOracle",
+      "reads": {
+        "BASE_FEED_1": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_1": "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 10000000000000000000000000000000000,
+        "VAULT": "0x0000000000000000000000000000000000000000",
+        "price": 1793926102471489871909826418
+      }
+    },
+    "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1": {
+      "contract": "AccessControlledOCR2Aggregator",
+      "reads": {
+        "decimals": 8,
+        "typeAndVersion": "AccessControlledOCR2Aggregator 1.0.0"
+      }
+    },
+    "0x4b0181102a0112a2ef11abee5563bb4a3176c9d7": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x4c7a561d15001c6ee5e05996591419b11962fa1a": {
+      "contract": "ERC1967Proxy",
+      "reads": {
+        "api3ServerV1": "0x709944a48caf83535e43471680fda4905fb3920a",
+        "api3ServerV1OevExtension": "0x2e787629c3b7545271240a87197108823ce8303b",
+        "dappId": 97381820396112656280419316871158196729529109392117797943603702394619445769965,
+        "dapiName": 38593711566007035851484234020501317129214951680389207057533527536832249593856,
+        "latestAnswer": 999787980000000000,
+        "dataFeedId": "0x2926425422ec39ffb10edcf50313616225ad1d6f49f4b255769809bc18bd2cb8"
+      }
+    },
+    "0x4c9edd5852cd905f086c759e8383e09bff1e68b3": {
+      "contract": "USDe",
+      "reads": {
+        "decimals": 18
+      }
+    },
+    "0x4dba941060e6aea542c07efb855e81cc34ffb1fc": {
+      "contract": null,
+      "reads": {
+        "price": 1209344828301411559168765200
+      }
+    },
+    "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5": {
+      "contract": "CEther",
+      "reads": {},
+      "market": "Compound V2"
+    },
+    "0x4dece678ceceb27446b35c672dc7d61f30bad69e": {
+      "contract": null,
+      "reads": {}
+    },
+    "0x4e0f19d310c31be732bae1a53b465087fdbdeab8": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x4f67e4d9bd67efa28236013288737d39aef48e79": {
+      "contract": "WstETHPriceFeed",
+      "reads": {
+        "decimals": 8,
+        "description": "Custom price feed for wstETH / ETH",
+        "latestRoundData": [
+          36893488147419104226,
+          125088051,
+          1797524046,
+          1797524063,
+          36893488147419104226
+        ],
+        "stETHtoETHPriceFeed": "0x86392dc19c0b719886221c78ab11eb8cf5c52812",
+        "wstETH": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+      }
+    },
+    "0x5147ea642caef7bd9c1265aadca78f997abb9649": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+        "decimals": 8,
+        "description": "ETH / USD",
+        "latestAnswer": 142947000000,
+        "latestRoundData": [
+          18446744073709579548,
+          142947000000,
+          1797550769,
+          1797550787,
+          18446744073709579548
+        ]
+      }
+    },
+    "0x5424384b256154046e9667ddfaaa5e550145215e": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+        "decimals": 8,
+        "description": "ETH / USD",
+        "latestAnswer": 142947000000,
+        "latestRoundData": [
+          36893488147419131164,
+          142947000000,
+          1797550769,
+          1797550787,
+          36893488147419131164
+        ]
+      }
+    },
+    "0x54586be62e3c3580375ae3723c145253060ca0c2": {
+      "contract": "AaveOracle",
+      "reads": {}
+    },
+    "0x54bcc589d9743e521c64233706fc8cb36d275b07": {
+      "contract": "AccessControlledOCR2Aggregator",
+      "reads": {
+        "decimals": 8,
+        "typeAndVersion": "AccessControlledOCR2Aggregator 1.0.0"
+      }
+    },
+    "0x56c136fc58686c8409f46458056c3f960d3ef21d": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 10000000000000000000000000000000000,
+        "price": 454159490895259612943136203737916513059
+      }
+    },
+    "0x57064f49ad7123c92560882a45518374ad982e85": {
+      "contract": "CurveStableSwapNG",
+      "reads": {}
+    },
+    "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x5d3a536e4d6dbd6114cc1ead35777bab948e3643": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 1000000000000000000000000,
+        "price": 1430554749941851245308529465
+      }
+    },
+    "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+        "decimals": 8,
+        "description": "ETH / USD",
+        "latestAnswer": 143027786607,
+        "latestRoundData": [
+          129127208515966899021,
+          143027786607,
+          1797550773,
+          1797550799,
+          129127208515966899021
+        ]
+      }
+    },
+    "0x60bffe4d6c359fa0d7494097c67de88c9300134c": {
+      "contract": "Api3ReaderProxyV1",
+      "reads": {}
+    },
+    "0x61ffe014ba17989e743c5f6cb21bf9697530b21e": {
+      "contract": "QuoterV2",
+      "reads": {}
+    },
+    "0x64cf83e9554a99aca4e23515908b706e1013071f": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x67fe41a94e779ccfa22cff02cc2957dc9c0e4286": {
+      "contract": "Vyper_contract",
+      "reads": {}
+    },
+    "0x6c8c6b02e7b2be14d4fa6022dfd6d75921d90e4e": {
+      "contract": "CErc20",
+      "reads": {}
+    },
+    "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b": {
+      "contract": "DualAggregator",
+      "reads": {
+        "decimals": 8,
+        "description": "BTC / USD",
+        "latestAnswer": 4466036600000,
+        "latestRoundData": [
+          16855,
+          4466036600000,
+          1797550746,
+          1797550787,
+          16855
+        ],
+        "typeAndVersion": "DualAggregator 1.0.0"
+      }
+    },
+    "0x6fedf03fc6a7def9725cccc11d9b2326ccc5df2b": {
+      "contract": "Api3ReaderProxyV1",
+      "reads": {}
+    },
+    "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x709944a48caf83535e43471680fda4905fb3920a": {
+      "contract": "Api3ServerV1",
+      "reads": {}
+    },
+    "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe": {
+      "contract": null,
+      "reads": {
+        "price": 4718265000000000000000000000000000000
+      }
+    },
+    "0x70e36f6bf80a52b3b46b3af8e106cc0ed743e8e4": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 10000000000000000,
+        "price": 1430277866070000000000000000
+      }
+    },
+    "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x7713dd9ca933848f6819f38b8352d9a15ea73f67": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x7b872dca70d9abbcd175b20ad3d3a796a7250828": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 1000000000000000000000000,
+        "price": 1430554749941851245308529465
+      }
+    },
+    "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8": {
+      "contract": "DualAggregator",
+      "reads": {
+        "decimals": 8,
+        "description": "ETH / USD",
+        "latestAnswer": 142947000000,
+        "latestRoundData": [
+          27932,
+          142947000000,
+          1797550769,
+          1797550787,
+          27932
+        ],
+        "typeAndVersion": "DualAggregator 1.0.0"
+      }
+    },
+    "0x7d4e742018fb52e48b08be73d041c18b21de6fb5": {
+      "contract": "AccessControlledOCR2Aggregator",
+      "reads": {
+        "decimals": 8,
+        "typeAndVersion": "AccessControlledOCR2Aggregator 1.0.0"
+      }
+    },
+    "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": {
+      "contract": "WstETH",
+      "reads": {
+        "decimals": 18,
+        "stETH": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      }
+    },
+    "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x80a2ae356fc9ef4305676f7a3e2ed04e12c33946": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x83f20f44975d03b1b09e64809b757c47f942beea": {
+      "contract": "SavingsDai",
+      "reads": {}
+    },
+    "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x86392dc19c0b719886221c78ab11eb8cf5c52812": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0xc9c8efa84eab332d1950e5ba0a913b090775825c",
+        "latestAnswer": 999020207363484000
+      }
+    },
+    "0x873cd44b860dedfe139f93e12a4acca0926ffb87": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "SCALE_FACTOR": 1000000,
+        "price": 1264086094151945539000000,
+        "BASE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1000000000000000000,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000"
+      }
+    },
+    "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2": {
+      "contract": "InitializableImmutableAdminUpgradeabilityProxy",
+      "reads": {}
+    },
+    "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 100000000000000000000000000,
+        "price": 446603660000000000000000000000000000000
+      }
+    },
+    "0x8cf42b08ad13761345531b839487aa4d113955d9": {
+      "contract": "PriceOracle",
+      "reads": {}
+    },
+    "0x8f6419e32c198789931d07910a1be1c75d8d09c1": {
+      "contract": null,
+      "reads": {
+        "primaryOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "backupOracle": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+        "currentOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "isPrimary": true,
+        "isBackup": false,
+        "price": 446603660000000000000000000000000000000
+      }
+    },
+    "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "decimals": 8,
+        "description": "USDC / USD",
+        "latestAnswer": 99980645,
+        "latestRoundData": [
+          73786976294838206563,
+          99980645,
+          1797520166,
+          1797520187,
+          73786976294838206563
+        ]
+      }
+    },
+    "0x91d32e6f01d6473b596f54c6e304e06d774f86b2": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "decimals": 8,
+        "description": "BTC / USD",
+        "latestAnswer": 4466036600000,
+        "latestRoundData": [
+          36893488147419120087,
+          4466036600000,
+          1797550746,
+          1797550787,
+          36893488147419120087
+        ]
+      }
+    },
+    "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x95b4ef2869ebd94beb4eee400a99824bf5dc325b": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0x9844da14d78a5709c64e1e936ca34b52a8dced3e": {
+      "contract": "Api3ReaderProxyV1",
+      "reads": {}
+    },
+    "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+        "decimals": 18,
+        "description": "USDC / ETH",
+        "latestAnswer": 697286531633975,
+        "latestRoundData": [
+          92233720368547766178,
+          697286531633975,
+          1797550728,
+          1797550751,
+          92233720368547766178
+        ]
+      }
+    },
+    "0x9971966f42d7d6da7d1841091f02a5b1a620e1f2": {
+      "contract": "AssetList",
+      "reads": {}
+    },
+    "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0x9b4655239e91dc9e1f7599bb88fba41b4542de5b": {
+      "contract": "MetaOracleDeviationTimelock",
+      "reads": {}
+    },
+    "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3": {
+      "contract": "AccessControlledOCR2Aggregator",
+      "reads": {
+        "decimals": 8,
+        "typeAndVersion": "AccessControlledOCR2Aggregator 1.0.0"
+      }
+    },
+    "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0x9d39a5de30e57443bff2a8307a4256c8797a3497": {
+      "contract": "StakedUSDeV2",
+      "reads": {
+        "asset": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+        "decimals": 18
+      }
+    },
+    "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+      "contract": "FiatTokenProxy",
+      "reads": {}
+    },
+    "0xa22851b7ef9e5432e3f0b9448a9b032cad7b4123": {
+      "contract": null,
+      "reads": {
+        "price": 0
+      }
+    },
+    "0xa2699232b341881b1ed85d91592b7c259e029acf": {
+      "contract": "WstETHCorrelatedAssetsPriceOracle",
+      "reads": {
+        "assetToBaseAggregator": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+        "decimals": 8,
+        "description": "wstETH / USD CAPO SVR Price Feed",
+        "getRatio": 1252107322482710366,
+        "isCapped": false,
+        "latestRoundData": [
+          36893488147419124714,
+          179140340195,
+          1797550767,
+          1797550787,
+          36893488147419124714
+        ],
+        "marketAggregator": "0x0000000000000000000000000000000000000000",
+        "ratioProvider": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+      }
+    },
+    "0xa5e3a55cea42b86560a5215094981c300899199d": {
+      "contract": "AccessControlledOCR2Aggregator",
+      "reads": {
+        "decimals": 8,
+        "typeAndVersion": "AccessControlledOCR2Aggregator 1.0.0"
+      }
+    },
+    "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 100000000000000000000000000,
+        "price": 446569718094000000000000000000000000000
+      }
+    },
+    "0xad88fc1a810379ef4efbf2d97ede57e306178e5a": {
+      "contract": "DualAggregator",
+      "reads": {
+        "decimals": 8,
+        "description": "ETH / USD",
+        "latestAnswer": 143071074643,
+        "latestRoundData": [
+          21482,
+          143071074643,
+          1797550767,
+          1797550787,
+          21482
+        ],
+        "typeAndVersion": "DualAggregator 1.0.0"
+      }
+    },
+    "0xae4750d0813b5e37a51f7629beedd72af1f9ca35": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 1000000000000000000000000000000000000,
+        "price": 1000000000000000000000000000000000000
+      }
+    },
+    "0xae7ab96520de3a18e5e111b5eaab095312d7fe84": {
+      "contract": "AppProxyUpgradeable",
+      "reads": {
+        "implementation": "0x028271e30a695c0527a0c50ca30603fed004cdb0"
+      }
+    },
+    "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xb3319f5d18bc0d84dd1b4825dcde5d5f7266d407": {
+      "contract": "CErc20",
+      "reads": {}
+    },
+    "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+        "decimals": 8,
+        "description": "BTC / USD",
+        "latestAnswer": 4465317173732,
+        "latestRoundData": [
+          36893488147419124595,
+          4465317173732,
+          1797550739,
+          1797550787,
+          36893488147419124595
+        ]
+      }
+    },
+    "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xbafe01ff935c7305907c33bf824352ee5979b526": {
+      "contract": "Comptroller",
+      "reads": {}
+    },
+    "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb": {
+      "contract": "Morpho",
+      "reads": {}
+    },
+    "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7": {
+      "contract": "TriPool",
+      "reads": {}
+    },
+    "0xc0053f3fbccd593758258334dfce24c2a9a673ad": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "decimals": 8,
+        "description": "ETH / USD",
+        "latestAnswer": 143071074643,
+        "latestRoundData": [
+          36893488147419124714,
+          143071074643,
+          1797550767,
+          1797550787,
+          36893488147419124714
+        ]
+      }
+    },
+    "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
+      "contract": "WETH9",
+      "reads": {}
+    },
+    "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4": {
+      "contract": "CErc20",
+      "reads": {},
+      "market": "Compound V2"
+    },
+    "0xc12af0c4aa39d3061c56cd3cb19f5e62deeaebde": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0xc26d4a1c46d884cff6de9800b6ae7a8cf48b4ff8": {
+      "contract": "PriceCapAdapterStable",
+      "reads": {
+        "ASSET_TO_USD_AGGREGATOR": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+        "decimals": 8,
+        "description": "Capped USDT/USD",
+        "isCapped": false,
+        "latestAnswer": 99887957
+      }
+    },
+    "0xc3d688b66703497daa19211eedff47f25384cdc3": {
+      "contract": "TransparentUpgradeableProxy",
+      "reads": {}
+    },
+    "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc": {
+      "contract": "WBTCPriceFeed",
+      "reads": {
+        "BTCToUSDPriceFeed": "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+        "WBTCToBTCPriceFeed": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+        "decimals": 8,
+        "description": "Custom price feed for WBTC / USD",
+        "latestRoundData": [
+          36893488147419120087,
+          4469832641789,
+          1797550746,
+          1797550787,
+          36893488147419120087
+        ]
+      }
+    },
+    "0xc9c8efa84eab332d1950e5ba0a913b090775825c": {
+      "contract": "AccessControlledOCR2Aggregator",
+      "reads": {}
+    },
+    "0xca11bde05977b3631167028862be2a173976ca11": {
+      "contract": "Multicall3",
+      "reads": {}
+    },
+    "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7": {
+      "contract": "DualAggregator",
+      "reads": {
+        "decimals": 8,
+        "description": "USDC / USD",
+        "latestAnswer": 99983839,
+        "latestRoundData": [
+          95,
+          99983839,
+          1797519985,
+          1797520007,
+          95
+        ],
+        "typeAndVersion": "DualAggregator 1.0.0"
+      }
+    },
+    "0xccf4429db6322d5c611ee964527d42e5d685dd6a": {
+      "contract": "CErc20Delegator",
+      "reads": {},
+      "market": "Compound V2"
+    },
+    "0xd340b57aacdd10f96fc1cf10e15921936f41e29c": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0xd82562bb17557231cd871e1b2525f3ab8d63d409": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "decimals": 8,
+        "description": "ETH / USD",
+        "latestAnswer": 143071074643,
+        "latestRoundData": [
+          18446744073709573098,
+          143071074643,
+          1797550767,
+          1797550787,
+          18446744073709573098
+        ]
+      }
+    },
+    "0xdaa4b74c6bac4e25188e64ebc68db5050b690cac": {
+      "contract": "CLSynchronicityPriceAdapterPegToBase",
+      "reads": {
+        "ASSET_TO_PEG": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+        "PEG_TO_BASE": "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a",
+        "decimals": 8,
+        "description": "wBTC/BTC/USD",
+        "latestAnswer": 4469112604023
+      }
+    },
+    "0xdc6fd5831277c693b1054e19e94047cb37c77615": {
+      "contract": "ChainlinkOracle",
+      "reads": {
+        "BASE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "BASE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_1": "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 1000000000000000000000000000000000000000000,
+        "VAULT": "0x0000000000000000000000000000000000000000",
+        "price": 1434130668861000857635735661
+      }
+    },
+    "0xdc715c751f1cc129a6b47fedc87d9918a4580502": {
+      "contract": "DualAggregator",
+      "reads": {
+        "decimals": 8,
+        "description": "BTC / USD",
+        "latestAnswer": 4465317173732,
+        "latestRoundData": [
+          21363,
+          4465317173732,
+          1797550739,
+          1797550787,
+          21363
+        ],
+        "typeAndVersion": "DualAggregator 1.0.0"
+      }
+    },
+    "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xdddd770badd886df3864029e4b377b5f6a2b6b83": {
+      "contract": "ChainlinkOracle",
+      "reads": {
+        "BASE_FEED_1": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+        "BASE_FEED_2": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+        "QUOTE_FEED_1": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 100000000000000000000000000,
+        "VAULT": "0x0000000000000000000000000000000000000000",
+        "price": 447035817205405644382470227112457616171
+      }
+    },
+    "0xe0554a476a092703abdb3ef35c80e0d76d32939f": {
+      "contract": "UniswapV3Pool",
+      "reads": {}
+    },
+    "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f": {
+      "contract": "MorphoChainlinkOracleV2",
+      "reads": {
+        "BASE_FEED_1": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+        "BASE_FEED_2": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+        "BASE_VAULT": "0x0000000000000000000000000000000000000000",
+        "BASE_VAULT_CONVERSION_SAMPLE": 1,
+        "QUOTE_FEED_1": "0x0000000000000000000000000000000000000000",
+        "QUOTE_FEED_2": "0x0000000000000000000000000000000000000000",
+        "QUOTE_VAULT": "0x0000000000000000000000000000000000000000",
+        "SCALE_FACTOR": 100000000,
+        "price": 1789648188156839079300000000
+      }
+    },
+    "0xe1d97bf61901b075e9626c8a2340a7de385861ef": {
+      "contract": "WstETHPriceCapAdapter",
+      "reads": {
+        "BASE_TO_USD_AGGREGATOR": "0x5424384b256154046e9667ddfaaa5e550145215e",
+        "RATIO_PROVIDER": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+        "decimals": 8,
+        "description": "Capped wstETH / stETH(ETH) / USD",
+        "getMaxRatioGrowthPerSecond": 3485697374,
+        "getRatio": 1252107322482710366,
+        "getSnapshotRatio": 1249147186214455561,
+        "getSnapshotTimestamp": 1794585407,
+        "isCapped": false,
+        "latestAnswer": 178984985426
+      }
+    },
+    "0xe234cadd30ee0df63a093fe541bd1c4f48c99629": {
+      "contract": "WethPriceOracle",
+      "reads": {
+        "customPrice": 0,
+        "price": 1430277866070000000000000000000000000000
+      }
+    },
+    "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad": {
+      "contract": null,
+      "reads": {
+        "primaryOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "backupOracle": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+        "currentOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "isPrimary": true,
+        "isBackup": false,
+        "price": 446603660000000000000000000000000000000
+      }
+    },
+    "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xe37e2c0d6c28f67e999fc27d6c4c3955700f0b02": {
+      "contract": "TestOracle",
+      "reads": {
+        "price": 100000000000000000000000000000000000000
+      }
+    },
+    "0xe65cdb6479bac1e22340e4e755fae7e509ecd06c": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+        "decimals": 8,
+        "description": "USDC / USD",
+        "latestAnswer": 99983839,
+        "latestRoundData": [
+          55340232221128654943,
+          99983839,
+          1797519985,
+          1797520007,
+          55340232221128654943
+        ]
+      }
+    },
+    "0xec4031539b851eec918b41fe3e03d7236fec7be8": {
+      "contract": "ProductApi3ReaderProxyV1",
+      "reads": {
+        "decimals": 18,
+        "description": "",
+        "latestAnswer": 1803529126767483597634,
+        "latestRoundData": [
+          0,
+          1803529126767483597634,
+          1797550955,
+          1797550955,
+          0
+        ],
+        "proxy1": "0x3ea363b8ce16a26bff70484883587dcf7e53c27d",
+        "proxy2": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a"
+      }
+    },
+    "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4": {
+      "contract": null,
+      "reads": {
+        "primaryOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "backupOracle": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+        "currentOracle": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+        "isPrimary": true,
+        "isBackup": false,
+        "price": 446603660000000000000000000000000000000
+      }
+    },
+    "0xf4030086522a5beea4988f8ca5b36dbc97bee88c": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+        "decimals": 8,
+        "description": "BTC / USD",
+        "latestAnswer": 4465697180940,
+        "latestRoundData": [
+          129127208515966889309,
+          4465697180940,
+          1797550739,
+          1797550763,
+          129127208515966889309
+        ]
+      }
+    },
+    "0xf5dce57282a584d2746faf1593d3121fcac444dc": {
+      "contract": "CErc20",
+      "reads": {}
+    },
+    "0xf650c3d88d12db855b8bf7d11be6c55a4e07dcc9": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372": {
+      "contract": null,
+      "reads": {},
+      "market": "Morpho Blue"
+    },
+    "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526": {
+      "contract": "ERC1967Proxy",
+      "reads": {
+        "api3ServerV1": "0x709944a48caf83535e43471680fda4905fb3920a",
+        "api3ServerV1OevExtension": "0x2e787629c3b7545271240a87197108823ce8303b",
+        "dappId": 17365895289527114663535864735618425419649114899813330533457675828227311300257,
+        "dapiName": 30001526853045492523357005546643722866450963423336379572273124267635077283840,
+        "latestAnswer": 45406320000000000000000,
+        "dataFeedId": "0x1e8bd11c4ee84803f7774ea34d36beb84e690900e3974a88bd6c9eb3c6a44e08"
+      }
+    },
+    "0xface851a4921ce59e912d19329929ce6da6eb0c7": {
+      "contract": "CErc20Delegator",
+      "reads": {}
+    },
+    "0xfbb7d09d1d9ad7f9714195dbd21a9834f3efde3d": {
+      "contract": "Api3ReaderProxyV1",
+      "reads": {}
+    },
+    "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23": {
+      "contract": "EACAggregatorProxy",
+      "reads": {
+        "aggregator": "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "decimals": 8,
+        "description": "WBTC / BTC",
+        "latestAnswer": 100084998,
+        "latestRoundData": [
+          36893488147419104148,
+          100084998,
+          1797515770,
+          1797515783,
+          36893488147419104148
+        ]
+      }
+    },
+    "Aave:WBTC": {
+      "contract": null,
+      "reads": {},
+      "market": "Aave V3"
+    },
+    "Aave:WETH": {
+      "contract": null,
+      "reads": {},
+      "market": "Aave V3"
+    },
+    "Aave:sUSDe": {
+      "contract": null,
+      "reads": {},
+      "market": "Aave V3"
+    },
+    "Aave:wstETH": {
+      "contract": null,
+      "reads": {},
+      "market": "Aave V3"
+    },
+    "Comet:WBTC": {
+      "contract": null,
+      "reads": {},
+      "market": "Compound III"
+    },
+    "Comet:WETH": {
+      "contract": null,
+      "reads": {},
+      "market": "Compound III"
+    },
+    "Comet:wstETH": {
+      "contract": null,
+      "reads": {},
+      "market": "Compound III"
+    }
+  },
+  "edges": [
+    {
+      "source": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+      "target": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+      "role": "BASE_FEED_2",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+      "target": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x0f948cba8231db7898ef36a4212581ad7b1b4580",
+      "target": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x167d283acac1b9ff39466a75aa82902f340f1f4d",
+      "target": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+      "role": "QUOTE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x167d283acac1b9ff39466a75aa82902f340f1f4d",
+      "target": "0xec4031539b851eec918b41fe3e03d7236fec7be8",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "currentOracle",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "primaryOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+      "target": "0x9b4655239e91dc9e1f7599bb88fba41b4542de5b",
+      "role": "EIP-1167",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+      "target": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+      "role": "backupOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+      "target": "0x2e787629c3b7545271240a87197108823ce8303b",
+      "role": "api3ServerV1OevExtension",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+      "target": "0x60bffe4d6c359fa0d7494097c67de88c9300134c",
+      "role": "EIP-1967",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+      "target": "0x709944a48caf83535e43471680fda4905fb3920a",
+      "role": "api3ServerV1",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+      "target": "0x2e787629c3b7545271240a87197108823ce8303b",
+      "role": "api3ServerV1OevExtension",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+      "target": "0x709944a48caf83535e43471680fda4905fb3920a",
+      "role": "api3ServerV1",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+      "target": "0x9844da14d78a5709c64e1e936ca34b52a8dced3e",
+      "role": "EIP-1967",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x3d9819210a31b4961b30ef54be2aed79b9c9cd3b",
+      "target": "0xbafe01ff935c7305907c33bf824352ee5979b526",
+      "role": "comptrollerImplementation",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+      "target": "0x9c41663bb8d6800c8050e2fbf98e86ad01c973e3",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x3ea363b8ce16a26bff70484883587dcf7e53c27d",
+      "target": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "role": "WST_ETH",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "target": "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b",
+      "role": "ASSET_TO_USD_AGGREGATOR",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
+      "target": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "role": "RATIO_PROVIDER",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
+      "target": "0xc26d4a1c46d884cff6de9800b6ae7a8cf48b4ff8",
+      "role": "BASE_TO_USD_AGGREGATOR",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+      "target": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+      "role": "BTCToUSDPriceFeed",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+      "target": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+      "role": "WBTCToBTCPriceFeed",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x48f7e36eb6b826b2df4b2e630b62cd25e89e40e2",
+      "target": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x48f7e36eb6b826b2df4b2e630b62cd25e89e40e2",
+      "target": "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+      "role": "QUOTE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+      "target": "0x2e787629c3b7545271240a87197108823ce8303b",
+      "role": "api3ServerV1OevExtension",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+      "target": "0x709944a48caf83535e43471680fda4905fb3920a",
+      "role": "api3ServerV1",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0x4c7a561d15001c6ee5e05996591419b11962fa1a",
+      "target": "0xfbb7d09d1d9ad7f9714195dbd21a9834f3efde3d",
+      "role": "EIP-1967",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x4dece678ceceb27446b35c672dc7d61f30bad69e",
+      "target": "0x67fe41a94e779ccfa22cff02cc2957dc9c0e4286",
+      "role": "EIP-1167",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+      "target": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "role": "wstETH",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+      "target": "0x86392dc19c0b719886221c78ab11eb8cf5c52812",
+      "role": "stETHtoETHPriceFeed",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x5147ea642caef7bd9c1265aadca78f997abb9649",
+      "target": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x5424384b256154046e9667ddfaaa5e550145215e",
+      "target": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+      "target": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874",
+      "role": "QUOTE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+      "target": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+      "target": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "QUOTE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+      "target": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+      "target": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+      "target": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "QUOTE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "target": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+      "role": "stETH",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x86392dc19c0b719886221c78ab11eb8cf5c52812",
+      "target": "0xc9c8efa84eab332d1950e5ba0a913b090775825c",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+      "target": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "role": "BASE_VAULT",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+      "target": "0x4295fe69b3e978eb511e4558b4407ad871612fcb",
+      "role": "EIP-1967",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "target": "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+      "target": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+      "role": "backupOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "currentOracle",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "primaryOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+      "target": "0x9b4655239e91dc9e1f7599bb88fba41b4542de5b",
+      "role": "EIP-1167",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "target": "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+      "target": "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+      "target": "0x26ae9b951f84e6c28f58a92133c30e312d42e0fe",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+      "target": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "role": "asset",
+      "kind": "underlying",
+      "active": false
+    },
+    {
+      "source": "0xa2699232b341881b1ed85d91592b7c259e029acf",
+      "target": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "role": "ratioProvider",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xa2699232b341881b1ed85d91592b7c259e029acf",
+      "target": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+      "role": "assetToBaseAggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+      "target": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+      "target": "0x028271e30a695c0527a0c50ca30603fed004cdb0",
+      "role": "implementation",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a",
+      "target": "0xdc715c751f1cc129a6b47fedc87d9918a4580502",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+      "target": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xc26d4a1c46d884cff6de9800b6ae7a8cf48b4ff8",
+      "target": "0x3e7d1eab13ad0104d2750b8863b489d65364e32d",
+      "role": "ASSET_TO_USD_AGGREGATOR",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+      "target": "0x0b07565a8ef48170e15918b251ebd95109b23255",
+      "role": "EIP-1967",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+      "target": "0x91d32e6f01d6473b596f54c6e304e06d774f86b2",
+      "role": "BTCToUSDPriceFeed",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+      "target": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+      "role": "WBTCToBTCPriceFeed",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xd82562bb17557231cd871e1b2525f3ab8d63d409",
+      "target": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xdaa4b74c6bac4e25188e64ebc68db5050b690cac",
+      "target": "0xb41e773f507f7a7ea890b1afb7d2b660c30c8b0a",
+      "role": "PEG_TO_BASE",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xdaa4b74c6bac4e25188e64ebc68db5050b690cac",
+      "target": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+      "role": "ASSET_TO_PEG",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xdc6fd5831277c693b1054e19e94047cb37c77615",
+      "target": "0x986b5e1e1755e3c2440e960477f25201b0a8bbd4",
+      "role": "QUOTE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "QUOTE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "target": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+      "role": "BASE_FEED_2",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "target": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f",
+      "target": "0x4f67e4d9bd67efa28236013288737d39aef48e79",
+      "role": "BASE_FEED_1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f",
+      "target": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+      "role": "BASE_FEED_2",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xe1d97bf61901b075e9626c8a2340a7de385861ef",
+      "target": "0x5424384b256154046e9667ddfaaa5e550145215e",
+      "role": "BASE_TO_USD_AGGREGATOR",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xe1d97bf61901b075e9626c8a2340a7de385861ef",
+      "target": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+      "role": "RATIO_PROVIDER",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "currentOracle",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "primaryOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+      "target": "0x9b4655239e91dc9e1f7599bb88fba41b4542de5b",
+      "role": "EIP-1167",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+      "target": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+      "role": "backupOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0xea674bbc33ae708bc9eb4ba348b04e4eb55b496b",
+      "target": "0xcc31418a98f7afc4a9e2f8ea8fa6cbd4dbb4c9f7",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xec4031539b851eec918b41fe3e03d7236fec7be8",
+      "target": "0x37422cc8e1487a0452cc0d0bf75877d86c63c88a",
+      "role": "proxy2",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xec4031539b851eec918b41fe3e03d7236fec7be8",
+      "target": "0x3ea363b8ce16a26bff70484883587dcf7e53c27d",
+      "role": "proxy1",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+      "target": "0x09dbf9502d43445b33883837a51d06fc9b9cdec4",
+      "role": "backupOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "currentOracle",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+      "target": "0x8c9464d99512dcd6f80be72aac20dafd9ea2c831",
+      "role": "primaryOracle",
+      "kind": "candidate",
+      "active": false
+    },
+    {
+      "source": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+      "target": "0x9b4655239e91dc9e1f7599bb88fba41b4542de5b",
+      "role": "EIP-1167",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0xf4030086522a5beea4988f8ca5b36dbc97bee88c",
+      "target": "0x4a3411ac2948b33c69666b35cc6d055b27ea84f1",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+      "target": "0x2e787629c3b7545271240a87197108823ce8303b",
+      "role": "api3ServerV1OevExtension",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+      "target": "0x6fedf03fc6a7def9725cccc11d9b2326ccc5df2b",
+      "role": "EIP-1967",
+      "kind": "implementation",
+      "active": false
+    },
+    {
+      "source": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526",
+      "target": "0x709944a48caf83535e43471680fda4905fb3920a",
+      "role": "api3ServerV1",
+      "kind": "infrastructure",
+      "active": false
+    },
+    {
+      "source": "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23",
+      "target": "0xa5e3a55cea42b86560a5215094981c300899199d",
+      "role": "aggregator",
+      "kind": "price",
+      "active": true
+    },
+    {
+      "source": "Aave:WETH",
+      "target": "0x5424384b256154046e9667ddfaaa5e550145215e",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:WETH",
+      "target": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:WETH",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:WETH",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:WETH",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:WETH",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:WETH",
+      "target": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Comet:WETH",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Comet:WETH",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:WETH",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:WETH",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:WETH",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:WBTC",
+      "target": "0xdaa4b74c6bac4e25188e64ebc68db5050b690cac",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:WBTC",
+      "target": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:WBTC",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:WBTC",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:WBTC",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:WBTC",
+      "target": "0xc8e4c3f58d5fc4409522503927ecea057ebba1fc",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Comet:WBTC",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Comet:WBTC",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:WBTC",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:WBTC",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:wstETH",
+      "target": "0xe1d97bf61901b075e9626c8a2340a7de385861ef",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:wstETH",
+      "target": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:wstETH",
+      "target": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+      "role": "via WETH leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:wstETH",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "via WETH leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:wstETH",
+      "target": "0xa2699232b341881b1ed85d91592b7c259e029acf",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Comet:wstETH",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Comet:wstETH",
+      "target": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+      "role": "via WETH leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Comet:wstETH",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "via WETH leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:sUSDe",
+      "target": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:sUSDe",
+      "target": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "Aave:sUSDe",
+      "target": "0x57064f49ad7123c92560882a45518374ad982e85",
+      "role": "via crvUSD leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:sUSDe",
+      "target": "0x4dece678ceceb27446b35c672dc7d61f30bad69e",
+      "role": "via crvUSD leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:sUSDe",
+      "target": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+      "role": "via sDAI leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:sUSDe",
+      "target": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+      "role": "via sDAI leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "Aave:sUSDe",
+      "target": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+      "role": "via sDAI leg 3",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5",
+      "target": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+      "target": "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xc11b1268c1a384e55c48c2391d8d480264a3a7f4",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+      "target": "0x45939657d1ca34a8fa39a924b71d28fe8431e581",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+      "target": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6",
+      "role": "debt oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "target": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e",
+      "target": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x2d60540b94a0a0cb3cc6dad6c7360cf8a4a32273da0b4da73aea9810dd2a2c1e",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "target": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724",
+      "target": "0xae4750d0813b5e37a51f7629beedd72af1f9ca35",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x577ef4e9add200a2397c3eea1420584561c596d883b5361b18b0d35b62f3c724",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095",
+      "target": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x58fa2543a8e941ea9513ed2074977a3711567a87872e865d6c409ea33b999095",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2",
+      "target": "0x167d283acac1b9ff39466a75aa82902f340f1f4d",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2",
+      "target": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+      "role": "via WETH leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "via WETH leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "target": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f",
+      "target": "0x4dba941060e6aea542c07efb855e81cc34ffb1fc",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f",
+      "target": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+      "role": "via WETH leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7433095f2f0f3ecb00714f4b6528a7166918fe2330003bb1d1c0a2d6bc85431f",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "via WETH leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "target": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "target": "0xe2725383b79b810576fe7a31c91bb60d9a1d0fad",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "target": "0xdc6fd5831277c693b1054e19e94047cb37c77615",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8",
+      "target": "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8",
+      "target": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+      "role": "via WETH leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "via WETH leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "target": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "target": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "target": "0x57064f49ad7123c92560882a45518374ad982e85",
+      "role": "via crvUSD leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "target": "0x4dece678ceceb27446b35c672dc7d61f30bad69e",
+      "role": "via crvUSD leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "target": "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+      "role": "via sDAI leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "target": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+      "role": "via sDAI leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "target": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7",
+      "role": "via sDAI leg 3",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759",
+      "target": "0x2954ed04b5e1634dba3d9cabe5bd23273bcbf2bf",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x88d720d2c07060d3152b3a3d81e40fc36a00b11b5fb62d8968c7f97234491759",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57",
+      "target": "0xa22851b7ef9e5432e3f0b9448a9b032cad7b4123",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9463cebf7d0057d5647851045c9bce6200ddae4c7de553dd0731adb72b00ba57",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "target": "0x0f948cba8231db7898ef36a4212581ad7b1b4580",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194",
+      "target": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9cd7e77c4da7cb0216f7525af26271a2281f5fca5f16f78b83f36043d6e0a194",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "target": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c",
+      "target": "0xe37e2c0d6c28f67e999fc27d6c4c3955700f0b02",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb06f75b14cdfb5f518e6c4a2711a62bdf81dc7080a9491fe3a981339af14cb5c",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc",
+      "target": "0x48f7e36eb6b826b2df4b2e630b62cd25e89e40e2",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc",
+      "target": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+      "role": "via WETH leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "via WETH leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea",
+      "target": "0xdddd770badd886df3864029e4b377b5f6a2b6b83",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea",
+      "target": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+      "role": "via WETH leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xb7681f7574630f038cea55e3c3bb53a0a6be12683bd94cb4555fdc1f55529dea",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "via WETH leg 2",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "target": "0x8f6419e32c198789931d07910a1be1c75d8d09c1",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "target": "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "target": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "target": "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6",
+      "target": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xddac43c721a67ea9f19b1c57d2de12039c99f3f271c90123f7d8fc9edb591ee6",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65",
+      "target": "0xe234cadd30ee0df63a093fe541bd1c4f48c99629",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xe3446542f42bf0f08582bf5cfdc1d94f3873cc9a91fc6009ca629d9c84d08c65",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "target": "0xdc6fd5831277c693b1054e19e94047cb37c77615",
+      "role": "configured collateral oracle",
+      "kind": "market",
+      "active": true
+    },
+    {
+      "source": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "target": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "role": "Uni 100 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "target": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "role": "Uni 500 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "target": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+      "role": "Uni 3000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    },
+    {
+      "source": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "target": "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387",
+      "role": "Uni 10000 leg 1",
+      "kind": "potential exit",
+      "active": false
+    }
+  ],
+  "pairs": [
+    {
+      "left": "Aave:WETH",
+      "right": "Comet:WETH",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WETH",
+      "right": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WETH",
+      "right": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WETH",
+      "right": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WETH",
+      "right": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WETH",
+      "right": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WETH",
+      "right": "0x7dde86a1e94561d9690ec678db673c1a6396365f7d1d65e129c5fff0990ff758",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WETH",
+      "right": "0x7f8aa8ea57fd7d7fc2b7d807c81478eacf2f52919e5e0e0c72a2c375b8a5b42c",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WETH",
+      "right": "0x94b823e6bd8ea533b4e33fbc307faea0b307301bc48763acc4d4aa4def7636cd",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+      ],
+      "feedProxies": [
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+      ],
+      "aggregators": [
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a"
+      ],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WETH",
+      "right": "0x9fc79d4a7c4b0d51e41a7930e15b5187ec2c383215a28bb0b8576e658a6e89a1",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WETH",
+      "right": "0xf9acc677910cc17f650416a22e2a14d5da7ccb9626db18f1bf94efe64f92b372",
+      "asset": "WETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WETH/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 100",
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WBTC",
+      "right": "Comet:WBTC",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "feedProxies": [
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "aggregators": [
+        "0xa5e3a55cea42b86560a5215094981c300899199d"
+      ],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WBTC",
+      "right": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WBTC",
+      "right": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "feedProxies": [
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "aggregators": [
+        "0xa5e3a55cea42b86560a5215094981c300899199d"
+      ],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WBTC",
+      "right": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WBTC",
+      "right": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WBTC",
+      "right": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:WBTC",
+      "right": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WBTC",
+      "right": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "feedProxies": [
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "aggregators": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b"
+      ],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WBTC",
+      "right": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [
+        "0x54bcc589d9743e521c64233706fc8cb36d275b07",
+        "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+      ],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [
+        "0xa5e3a55cea42b86560a5215094981c300899199d",
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "feedProxies": [
+        "0xfdfd9c85ad200c506cf9e21f1fd8dd01932fbb23"
+      ],
+      "aggregators": [
+        "0xa5e3a55cea42b86560a5215094981c300899199d"
+      ],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WBTC",
+      "right": "0x704e020b95cbf452e7a30545d5f72a241c4238eebf9d1c67657fdd4a488581e0",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WBTC",
+      "right": "0x79cad5afdeffd68a722b33477f013a8541af0d974568f161b69481fb01b2b93e",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WBTC",
+      "right": "0x7c000eacd6c13e1b0c7ea34a7fc5bed776ac2f80d29e28d74fac612c9c436400",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "feedProxies": [
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "aggregators": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b"
+      ],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Comet:WBTC",
+      "right": "0xc5452afcc3f0f2c1ba26bc948283348b244f865da4b6ec5689535975db901bc9",
+      "asset": "WBTC",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "WBTC/USDC",
+      "identicalContracts": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b",
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "feedProxies": [
+        "0x91d32e6f01d6473b596f54c6e304e06d774f86b2"
+      ],
+      "aggregators": [
+        "0x6f3f8d82694d52e6b6171a7b26a88c9554e7999b"
+      ],
+      "conversion": [],
+      "commonRoutes": [
+        "Uni 10000",
+        "Uni 3000",
+        "Uni 500"
+      ]
+    },
+    {
+      "left": "Aave:wstETH",
+      "right": "Comet:wstETH",
+      "asset": "wstETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "wstETH/USDC",
+      "identicalContracts": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "commonRoutes": [
+        "via WETH"
+      ]
+    },
+    {
+      "left": "Aave:wstETH",
+      "right": "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2",
+      "asset": "wstETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "wstETH/USDC",
+      "identicalContracts": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "commonRoutes": [
+        "via WETH"
+      ]
+    },
+    {
+      "left": "Aave:wstETH",
+      "right": "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8",
+      "asset": "wstETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "wstETH/USDC",
+      "identicalContracts": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "commonRoutes": [
+        "via WETH"
+      ]
+    },
+    {
+      "left": "Aave:wstETH",
+      "right": "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc",
+      "asset": "wstETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "wstETH/USDC",
+      "identicalContracts": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "commonRoutes": [
+        "via WETH"
+      ]
+    },
+    {
+      "left": "Comet:wstETH",
+      "right": "0x6d2fba32b8649d92432d036c16aa80779034b7469b63abc259b17678857f31c2",
+      "asset": "wstETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "wstETH/USDC",
+      "identicalContracts": [
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "commonRoutes": [
+        "via WETH"
+      ]
+    },
+    {
+      "left": "Comet:wstETH",
+      "right": "0x7e585a933ffe8443c371b4f8cfeb4430f5f6a14c2f32a898c26662c67a1cb8b8",
+      "asset": "wstETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "wstETH/USDC",
+      "identicalContracts": [
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+      ],
+      "feedProxies": [
+        "0xc0053f3fbccd593758258334dfce24c2a9a673ad"
+      ],
+      "aggregators": [
+        "0xad88fc1a810379ef4efbf2d97ede57e306178e5a"
+      ],
+      "conversion": [
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "commonRoutes": [
+        "via WETH"
+      ]
+    },
+    {
+      "left": "Comet:wstETH",
+      "right": "0xb323495f7e4148be5643a4ea4a8221eef163e4bccfdedc2a6f4696baacbc86cc",
+      "asset": "wstETH",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "wstETH/USDC",
+      "identicalContracts": [
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [
+        "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+      ],
+      "commonRoutes": [
+        "via WETH"
+      ]
+    },
+    {
+      "left": "Aave:sUSDe",
+      "right": "0x85c7f4374f3a403b36d54cc284983b2b02bbd8581ee0f3c36494447b87d9fcab",
+      "asset": "sUSDe",
+      "sameOracle": false,
+      "sharedDebtInputs": [],
+      "commonEconomicExposure": "sUSDe/USDC",
+      "identicalContracts": [
+        "0x9d39a5de30e57443bff2a8307a4256c8797a3497"
+      ],
+      "feedProxies": [],
+      "aggregators": [],
+      "conversion": [
+        "0x9d39a5de30e57443bff2a8307a4256c8797a3497"
+      ],
+      "commonRoutes": [
+        "via crvUSD",
+        "via sDAI"
+      ]
+    }
+  ],
+  "ethUSD": [
+    {
+      "name": "eth-usd-svr",
+      "primary": "0x5147ea642caef7bd9c1265aadca78f997abb9649",
+      "aggregator": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+      "answer": 142947000000,
+      "secondary": "0x5424384b256154046e9667ddfaaa5e550145215e",
+      "secondaryAnswer": 142947000000,
+      "cutoffSeconds": 30
+    },
+    {
+      "name": "eth-usd",
+      "primary": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+      "aggregator": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+      "answer": 143027786607
+    },
+    {
+      "name": "eth-usd-shared-svr",
+      "primary": "0xd82562bb17557231cd871e1b2525f3ab8d63d409",
+      "aggregator": "0xad88fc1a810379ef4efbf2d97ede57e306178e5a",
+      "answer": 143071074643,
+      "secondary": "0xc0053f3fbccd593758258334dfce24c2a9a673ad",
+      "secondaryAnswer": 143071074643,
+      "cutoffSeconds": 60
+    }
+  ],
+  "routes": [
+    {
+      "asset": "WETH",
+      "route": "Uni 100",
+      "pools": [
+        "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+      ],
+      "size": 100,
+      "quotes": {
+        "0": "0",
+        "10": "14186.33149",
+        "20": "28098.391045",
+        "50": "68136.347787",
+        "100": "128992.94444",
+        "200": "225688.162046",
+        "500": "390025.333858",
+        "1000": "508798.662076"
+      },
+      "accepted": true,
+      "single": "128992.94444",
+      "naive": "257985.88888",
+      "joint": "225688.162046",
+      "second": "96695.217606",
+      "overstatement": "32297.726834"
+    },
+    {
+      "asset": "WETH",
+      "route": "Uni 500",
+      "pools": [
+        "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+      ],
+      "size": 100,
+      "quotes": {
+        "0": "0",
+        "10": "14302.108338",
+        "20": "28579.795094",
+        "30": "42832.800973",
+        "40": "57061.186365",
+        "50": "71264.862582",
+        "110": "155967.146763",
+        "120": "169997.491054",
+        "130": "184003.011107",
+        "140": "197983.521255",
+        "150": "211938.965031",
+        "160": "225869.396368",
+        "170": "239774.881395",
+        "180": "253655.48527",
+        "190": "267511.25153",
+        "200": "281342.057161",
+        "500": "684274.576132",
+        "1000": "1297733.817532",
+        "60": "85443.731506",
+        "70": "99597.842466",
+        "80": "113727.245976",
+        "90": "127831.961678",
+        "100": "141911.977621",
+        "5": "7154.08425",
+        "15": "21444.039556",
+        "25": "35709.379567",
+        "35": "49950.067253",
+        "45": "64166.128644",
+        "105": "148942.668796",
+        "115": "162985.419648",
+        "125": "177003.361946",
+        "135": "190996.401699",
+        "145": "204964.373786",
+        "155": "218907.303093",
+        "165": "232825.253043",
+        "175": "246718.289783",
+        "185": "260586.474066",
+        "195": "274429.778073",
+        "55": "78357.3945",
+        "65": "92523.878274",
+        "75": "106665.63201",
+        "85": "120782.686594",
+        "95": "134875.068449"
+      },
+      "accepted": true,
+      "single": "141911.977621",
+      "naive": "283823.955242",
+      "joint": "281342.057161",
+      "second": "139430.079540",
+      "overstatement": "2481.898081"
+    },
+    {
+      "asset": "WETH",
+      "route": "Uni 3000",
+      "pools": [
+        "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8"
+      ],
+      "size": 100,
+      "quotes": {
+        "0": "0",
+        "10": "14301.56554",
+        "20": "28600.941515",
+        "30": "42898.128428",
+        "40": "57193.126605",
+        "50": "71485.930978",
+        "110": "157196.659865",
+        "120": "171474.103175",
+        "130": "185749.354069",
+        "140": "200022.413052",
+        "150": "214293.280629",
+        "160": "228561.957304",
+        "170": "242828.443582",
+        "180": "257092.739968",
+        "190": "271354.846966",
+        "200": "285614.765079",
+        "500": "712398.887378",
+        "1000": "1419482.945922",
+        "60": "85776.539395",
+        "70": "100064.952364",
+        "80": "114351.170389",
+        "90": "128635.193978",
+        "100": "142917.023635",
+        "5": "7151.056497",
+        "15": "21451.527192",
+        "25": "35749.808573",
+        "35": "50045.901144",
+        "45": "64339.803317",
+        "105": "150057.115897",
+        "115": "164335.655604",
+        "125": "178612.002642",
+        "135": "192886.157518",
+        "145": "207158.120734",
+        "155": "221427.892797",
+        "165": "235695.474211",
+        "175": "249960.86548",
+        "185": "264224.067109",
+        "195": "278485.079601",
+        "55": "78631.509649",
+        "65": "92921.020279",
+        "75": "107208.335713",
+        "85": "121493.456457",
+        "95": "135776.383016"
+      },
+      "accepted": true,
+      "single": "142917.023635",
+      "naive": "285834.047270",
+      "joint": "285614.765079",
+      "second": "142697.741444",
+      "overstatement": "219.282191"
+    },
+    {
+      "asset": "WETH",
+      "route": "Uni 10000",
+      "pools": [
+        "0x7bea39867e4169dbe237d55c8242a8f2fcdcc387"
+      ],
+      "size": 100,
+      "quotes": {
+        "0": "0",
+        "10": "13969.446998",
+        "20": "27286.079297",
+        "50": "63358.252425",
+        "100": "94957.093404",
+        "200": "94961.490547",
+        "500": "94962.227558",
+        "1000": "94962.818357"
+      },
+      "accepted": true,
+      "single": "94957.093404",
+      "naive": "189914.186808",
+      "joint": "94961.490547",
+      "second": "4.397143",
+      "overstatement": "94952.696261"
+    },
+    {
+      "asset": "WBTC",
+      "route": "Uni 100",
+      "pools": [
+        "0x026babd2ae9379525030fc2574e39bc156c10583"
+      ],
+      "size": 1,
+      "quotes": {
+        "0": "0",
+        "1": "0.34678",
+        "2": "0.34678",
+        "5": "0.34678",
+        "10": "0.34678"
+      },
+      "accepted": false
+    },
+    {
+      "asset": "WBTC",
+      "route": "Uni 500",
+      "pools": [
+        "0x9a772018fbd77fcd2d25657e5c547baff3fd7d16"
+      ],
+      "size": 1,
+      "quotes": {
+        "0": "0",
+        "1": "13331.885482",
+        "2": "15620.017438",
+        "5": "17408.728435",
+        "10": "18098.815955"
+      },
+      "accepted": true,
+      "single": "13331.885482",
+      "naive": "26663.770964",
+      "joint": "15620.017438",
+      "second": "2288.131956",
+      "overstatement": "11043.753526"
+    },
+    {
+      "asset": "WBTC",
+      "route": "Uni 3000",
+      "pools": [
+        "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35"
+      ],
+      "size": 1,
+      "quotes": {
+        "0": "0",
+        "1": "44508.72633",
+        "2": "88869.984102",
+        "5": "221076.337943",
+        "10": "438519.103062"
+      },
+      "accepted": true,
+      "single": "44508.72633",
+      "naive": "89017.45266",
+      "joint": "88869.984102",
+      "second": "44361.257772",
+      "overstatement": "147.468558"
+    },
+    {
+      "asset": "WBTC",
+      "route": "Uni 10000",
+      "pools": [
+        "0xcbfb0745b8489973bf7b334d54fdbd573df7ef3c"
+      ],
+      "size": 1,
+      "quotes": {
+        "0": "0",
+        "1": "4546.301202",
+        "2": "4546.301205",
+        "5": "4546.301207",
+        "10": "4546.301207"
+      },
+      "accepted": true,
+      "single": "4546.301202",
+      "naive": "9092.602404",
+      "joint": "4546.301205",
+      "second": "0.000003",
+      "overstatement": "4546.301199"
+    },
+    {
+      "asset": "wstETH",
+      "route": "Uni 500",
+      "pools": [
+        "0x4622df6fb2d9bee0dcdacf545acdb6a2b2f4f863"
+      ],
+      "size": 100,
+      "quotes": {
+        "0": "0",
+        "10": null,
+        "20": null,
+        "100": null,
+        "200": null
+      },
+      "accepted": false
+    },
+    {
+      "asset": "wstETH",
+      "route": "Uni 3000",
+      "pools": [
+        "0x173821f6ad4c5324cd35753a9fd12d92f2eaab29"
+      ],
+      "size": 100,
+      "quotes": {
+        "0": "0",
+        "10": null,
+        "20": null,
+        "100": null,
+        "200": null
+      },
+      "accepted": false
+    },
+    {
+      "asset": "sUSDe",
+      "route": "Uni 100",
+      "pools": [
+        "0x64cf83e9554a99aca4e23515908b706e1013071f"
+      ],
+      "size": 100000,
+      "quotes": {
+        "0": "0",
+        "10000": null,
+        "20000": null,
+        "100000": null,
+        "200000": null
+      },
+      "accepted": false
+    },
+    {
+      "asset": "sUSDe",
+      "route": "Uni 500",
+      "pools": [
+        "0x4e0f19d310c31be732bae1a53b465087fdbdeab8"
+      ],
+      "size": 100000,
+      "quotes": {
+        "0": "0",
+        "10000": null,
+        "20000": null,
+        "100000": null,
+        "200000": null
+      },
+      "accepted": false
+    },
+    {
+      "asset": "wstETH",
+      "route": "via WETH",
+      "pools": [
+        "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+        "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8"
+      ],
+      "size": 100,
+      "quotes": {
+        "10": "17889.737023",
+        "20": "35775.960574",
+        "100": "178739.069387",
+        "200": "357126.459829"
+      },
+      "accepted": true,
+      "single": "178739.069387",
+      "naive": "357478.138774",
+      "joint": "357126.459829",
+      "second": "178387.390442",
+      "overstatement": "351.678945"
+    },
+    {
+      "asset": "sUSDe",
+      "route": "via crvUSD",
+      "pools": [
+        "0x57064f49ad7123c92560882a45518374ad982e85",
+        "0x4dece678ceceb27446b35c672dc7d61f30bad69e"
+      ],
+      "size": 100000,
+      "quotes": {
+        "10000": "12627.398793",
+        "20000": "25246.019365",
+        "100000": "126011.651117",
+        "200000": "251622.01886"
+      },
+      "accepted": true,
+      "single": "126011.651117",
+      "naive": "252023.302234",
+      "joint": "251622.01886",
+      "second": "125610.367743",
+      "overstatement": "401.283374"
+    },
+    {
+      "asset": "sUSDe",
+      "route": "via sDAI",
+      "pools": [
+        "0x167478921b907422f8e88b43c4af2b8bea278d3a",
+        "0x83f20f44975d03b1b09e64809b757c47f942beea",
+        "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7"
+      ],
+      "size": 100000,
+      "quotes": {
+        "10000": "12637.522372",
+        "20000": "25273.963603",
+        "100000": "126323.118468",
+        "200000": "252431.057986"
+      },
+      "accepted": true,
+      "single": "126323.118468",
+      "naive": "252646.236936",
+      "joint": "252431.057986",
+      "second": "126107.939518",
+      "overstatement": "215.178950"
+    }
+  ],
+  "splits": [
+    {
+      "low_fee": 0,
+      "high_fee": 200,
+      "out": "285614.765079"
+    },
+    {
+      "low_fee": 5,
+      "high_fee": 195,
+      "out": "285639.163851"
+    },
+    {
+      "low_fee": 10,
+      "high_fee": 190,
+      "out": "285656.955304"
+    },
+    {
+      "low_fee": 15,
+      "high_fee": 185,
+      "out": "285668.106665"
+    },
+    {
+      "low_fee": 20,
+      "high_fee": 180,
+      "out": "285672.535062"
+    },
+    {
+      "low_fee": 25,
+      "high_fee": 175,
+      "out": "285670.245047"
+    },
+    {
+      "low_fee": 30,
+      "high_fee": 170,
+      "out": "285661.244555"
+    },
+    {
+      "low_fee": 35,
+      "high_fee": 165,
+      "out": "285645.541464"
+    },
+    {
+      "low_fee": 40,
+      "high_fee": 160,
+      "out": "285623.143669"
+    },
+    {
+      "low_fee": 45,
+      "high_fee": 155,
+      "out": "285594.021441"
+    },
+    {
+      "low_fee": 50,
+      "high_fee": 150,
+      "out": "285558.143211"
+    },
+    {
+      "low_fee": 55,
+      "high_fee": 145,
+      "out": "285515.515234"
+    },
+    {
+      "low_fee": 60,
+      "high_fee": 140,
+      "out": "285466.144558"
+    },
+    {
+      "low_fee": 65,
+      "high_fee": 135,
+      "out": "285410.035792"
+    },
+    {
+      "low_fee": 70,
+      "high_fee": 130,
+      "out": "285347.196535"
+    },
+    {
+      "low_fee": 75,
+      "high_fee": 125,
+      "out": "285277.634652"
+    },
+    {
+      "low_fee": 80,
+      "high_fee": 120,
+      "out": "285201.349151"
+    },
+    {
+      "low_fee": 85,
+      "high_fee": 115,
+      "out": "285118.342198"
+    },
+    {
+      "low_fee": 90,
+      "high_fee": 110,
+      "out": "285028.621543"
+    },
+    {
+      "low_fee": 95,
+      "high_fee": 105,
+      "out": "284932.184346"
+    },
+    {
+      "low_fee": 100,
+      "high_fee": 100,
+      "out": "284829.001256"
+    },
+    {
+      "low_fee": 105,
+      "high_fee": 95,
+      "out": "284719.051812"
+    },
+    {
+      "low_fee": 110,
+      "high_fee": 90,
+      "out": "284602.340741"
+    },
+    {
+      "low_fee": 115,
+      "high_fee": 85,
+      "out": "284478.876105"
+    },
+    {
+      "low_fee": 120,
+      "high_fee": 80,
+      "out": "284348.661443"
+    },
+    {
+      "low_fee": 125,
+      "high_fee": 75,
+      "out": "284211.697659"
+    },
+    {
+      "low_fee": 130,
+      "high_fee": 70,
+      "out": "284067.963471"
+    },
+    {
+      "low_fee": 135,
+      "high_fee": 65,
+      "out": "283917.421978"
+    },
+    {
+      "low_fee": 140,
+      "high_fee": 60,
+      "out": "283760.060650"
+    },
+    {
+      "low_fee": 145,
+      "high_fee": 55,
+      "out": "283595.883435"
+    },
+    {
+      "low_fee": 150,
+      "high_fee": 50,
+      "out": "283424.896009"
+    },
+    {
+      "low_fee": 155,
+      "high_fee": 45,
+      "out": "283247.106410"
+    },
+    {
+      "low_fee": 160,
+      "high_fee": 40,
+      "out": "283062.522973"
+    },
+    {
+      "low_fee": 165,
+      "high_fee": 35,
+      "out": "282871.154187"
+    },
+    {
+      "low_fee": 170,
+      "high_fee": 30,
+      "out": "282673.009823"
+    },
+    {
+      "low_fee": 175,
+      "high_fee": 25,
+      "out": "282468.098356"
+    },
+    {
+      "low_fee": 180,
+      "high_fee": 20,
+      "out": "282256.426785"
+    },
+    {
+      "low_fee": 185,
+      "high_fee": 15,
+      "out": "282038.001258"
+    },
+    {
+      "low_fee": 190,
+      "high_fee": 10,
+      "out": "281812.81707"
+    },
+    {
+      "low_fee": 195,
+      "high_fee": 5,
+      "out": "281580.834570"
+    },
+    {
+      "low_fee": 200,
+      "high_fee": 0,
+      "out": "281342.057161"
+    }
+  ],
+  "best": {
+    "low_fee": 20,
+    "high_fee": 180,
+    "out": "285672.535062"
+  }
+}

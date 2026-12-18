@@ -1,0 +1,510 @@
+{
+ "0x5424384b256154046e9667ddfaaa5e550145215e/description": {
+  "address": "0x5424384b256154046e9667ddfaaa5e550145215e",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "ETH / USD"
+ },
+ "0x5424384b256154046e9667ddfaaa5e550145215e/latestAnswer": {
+  "address": "0x5424384b256154046e9667ddfaaa5e550145215e",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 142947000000
+ },
+ "0x5424384b256154046e9667ddfaaa5e550145215e/latestRoundData": {
+  "address": "0x5424384b256154046e9667ddfaaa5e550145215e",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   36893488147419131164,
+   142947000000,
+   1797550769,
+   1797550787,
+   36893488147419131164
+  ]
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/BASE_FEED_1": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0xfa5d16e31bd7325119d8c718eac1fd6f5b2d1526"
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/BASE_FEED_2": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/BASE_VAULT": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/QUOTE_FEED_1": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x2bb37d8bea49b4e7dfe3e95337d9662c9e120874"
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/QUOTE_FEED_2": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/QUOTE_VAULT": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/SCALE_FACTOR": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "SCALE_FACTOR()",
+  "args": [],
+  "output": "uint256",
+  "value": 10000000000000000000000000000000000
+ },
+ "0x56c136fc58686c8409f46458056c3f960d3ef21d/price": {
+  "address": "0x56c136fc58686c8409f46458056c3f960d3ef21d",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 454159490895259612943136203737916513059
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/BASE_FEED_1": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419"
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/BASE_FEED_2": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/BASE_VAULT": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/QUOTE_FEED_1": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/QUOTE_FEED_2": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/QUOTE_VAULT": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/SCALE_FACTOR": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "SCALE_FACTOR()",
+  "args": [],
+  "output": "uint256",
+  "value": 1000000000000000000000000
+ },
+ "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c/price": {
+  "address": "0x5ea7998188e9b9ea1b146067ef29d32d7a7fe70c",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 1430554749941851245308529465
+ },
+ "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419/aggregator": {
+  "address": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+  "function": "aggregator()",
+  "args": [],
+  "output": "address",
+  "value": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5"
+ },
+ "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419/decimals": {
+  "address": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419/description": {
+  "address": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "ETH / USD"
+ },
+ "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419/latestAnswer": {
+  "address": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 143027786607
+ },
+ "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419/latestRoundData": {
+  "address": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   129127208515966899021,
+   143027786607,
+   1797550773,
+   1797550799,
+   129127208515966899021
+  ]
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/BASE_FEED_1": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/BASE_FEED_2": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/QUOTE_FEED_1": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/QUOTE_FEED_2": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/BASE_VAULT": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/QUOTE_VAULT": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/VAULT": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "VAULT()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/price": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 4718265000000000000000000000000000000
+ },
+ "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe/aggregator": {
+  "address": "0x70e0b687b85a79aa8d936affc8ba6f9a1fb7befe",
+  "function": "aggregator()",
+  "args": [],
+  "output": "address",
+  "value": null
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/BASE_FEED_1": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419"
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/BASE_FEED_2": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/BASE_VAULT": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/QUOTE_FEED_1": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/QUOTE_FEED_2": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/QUOTE_VAULT": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/SCALE_FACTOR": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "SCALE_FACTOR()",
+  "args": [],
+  "output": "uint256",
+  "value": 10000000000000000
+ },
+ "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d/price": {
+  "address": "0x727c2b72d9723a3cd053962d5bb2bffca2f9a54d",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 1430277866070000000000000000
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/BASE_FEED_1": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419"
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/BASE_FEED_2": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/BASE_VAULT": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/QUOTE_FEED_1": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x8fffffd4afb6115b954bd326cbe7b4ba576818f6"
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/QUOTE_FEED_2": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/QUOTE_VAULT": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/SCALE_FACTOR": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "SCALE_FACTOR()",
+  "args": [],
+  "output": "uint256",
+  "value": 1000000000000000000000000
+ },
+ "0x7b872dca70d9abbcd175b20ad3d3a796a7250828/price": {
+  "address": "0x7b872dca70d9abbcd175b20ad3d3a796a7250828",
+  "function": "price()",
+  "args": [],
+  "output": "uint256",
+  "value": 1430554749941851245308529465
+ },
+ "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8/decimals": {
+  "address": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8/description": {
+  "address": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": "ETH / USD"
+ },
+ "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8/latestAnswer": {
+  "address": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": 142947000000
+ },
+ "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8/latestRoundData": {
+  "address": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": [
+   27932,
+   142947000000,
+   1797550769,
+   1797550787,
+   27932
+  ]
+ },
+ "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8/typeAndVersion": {
+  "address": "0x7c7fdfca295a787ded12bb5c1a49a8d2cc20e3f8",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "DualAggregator 1.0.0"
+ },
+ "0x7d4e742018fb52e48b08be73d041c18b21de6fb5/decimals": {
+  "address": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+  "function": "decimals()",
+  "args": [],
+  "output": "uint8",
+  "value": 8
+ },
+ "0x7d4e742018fb52e48b08be73d041c18b21de6fb5/description": {
+  "address": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+  "function": "description()",
+  "args": [],
+  "output": "string",
+  "value": null
+ },
+ "0x7d4e742018fb52e48b08be73d041c18b21de6fb5/latestAnswer": {
+  "address": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+  "function": "latestAnswer()",
+  "args": [],
+  "output": "int256",
+  "value": null
+ },
+ "0x7d4e742018fb52e48b08be73d041c18b21de6fb5/latestRoundData": {
+  "address": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+  "function": "latestRoundData()",
+  "args": [],
+  "output": "(uint80,int256,uint256,uint256,uint80)",
+  "value": null
+ },
+ "0x7d4e742018fb52e48b08be73d041c18b21de6fb5/typeAndVersion": {
+  "address": "0x7d4e742018fb52e48b08be73d041c18b21de6fb5",
+  "function": "typeAndVersion()",
+  "args": [],
+  "output": "string",
+  "value": "AccessControlledOCR2Aggregator 1.0.0"
+ },
+ "0x873cd44b860dedfe139f93e12a4acca0926ffb87/BASE_FEED_1": {
+  "address": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+  "function": "BASE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x873cd44b860dedfe139f93e12a4acca0926ffb87/BASE_FEED_2": {
+  "address": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+  "function": "BASE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x873cd44b860dedfe139f93e12a4acca0926ffb87/BASE_VAULT": {
+  "address": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+  "function": "BASE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x9d39a5de30e57443bff2a8307a4256c8797a3497"
+ },
+ "0x873cd44b860dedfe139f93e12a4acca0926ffb87/BASE_VAULT_CONVERSION_SAMPLE": {
+  "address": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+  "function": "BASE_VAULT_CONVERSION_SAMPLE()",
+  "args": [],
+  "output": "uint256",
+  "value": 1000000000000000000
+ },
+ "0x873cd44b860dedfe139f93e12a4acca0926ffb87/QUOTE_FEED_1": {
+  "address": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+  "function": "QUOTE_FEED_1()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x873cd44b860dedfe139f93e12a4acca0926ffb87/QUOTE_FEED_2": {
+  "address": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+  "function": "QUOTE_FEED_2()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ },
+ "0x873cd44b860dedfe139f93e12a4acca0926ffb87/QUOTE_VAULT": {
+  "address": "0x873cd44b860dedfe139f93e12a4acca0926ffb87",
+  "function": "QUOTE_VAULT()",
+  "args": [],
+  "output": "address",
+  "value": "0x0000000000000000000000000000000000000000"
+ }
+}
