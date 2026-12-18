@@ -1,0 +1,17 @@
+{
+  "https://ethereum-rpc.publicnode.com": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}\n",
+  "https://eth.llamarpc.com": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if g",
+  "https://eth.drpc.org": "{\"id\":1,\"jsonrpc\":\"2.0\",\"result\":\"0x0000000000000000000000000000000000000000000000000000000000093a80\"}",
+  "https://ethereum.public.blockpi.network/v1/rpc/public": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"historical state db27860d9f5e722c1785406c7e431fd0f26c84ce9eb7d68d788961f1ff6c90d3 is not available\"}}",
+  "https://eth.merkle.io": "{\"id\":1,\"result\":\"0x0000000000000000000000000000000000000000000000000000000000093a80\",\"jsonrpc\":\"2.0\"}\n",
+  "https://ethereum.publicnode.com": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1}\n",
+  "https://eth-mainnet.public.blastapi.io": "{\"jsonrpc\":\"2.0\",\"result\":\"0x0000000000000000000000000000000000000000000000000000000000093a80\",\"id\":1}",
+  "https://ethereum.rpc.subquery.network/public": "ConnectionError",
+  "https://1rpc.io/eth": "{\"codespace\":\"api\",\"code\":111,\"error\":\"too many requests from this address\",\"scheme\":\"budget\",\"accepts\":[{\"scheme\":\"budget\",\"network\":\"base\",\"asset\":\"usdc\",\"contract\":\"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\",\"pay_to\":\"0x41840d5aeD4bd483E885aD053E",
+  "https://eth.api.onfinality.io/public": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32029,\"message\":\"Too Many Requests, Please apply an OnFinality API key or contact us to receive a higher rate limit\"},\"id\":1}",
+  "https://rpc.flashbots.net": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32601,\"message\":\"rpc method is not whitelisted\"},\"id\":1}\n",
+  "https://ethereum.blockpi.network/v1/rpc/public": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":100021,\"message\":\"Apikey not found\"}}",
+  "https://eth-mainnet.g.alchemy.com/v2/demo": "",
+  "https://ethereum.public.curie.radiumblock.co/http/mainnet": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if g",
+  "https://eth.rpc.blxrbdn.com": "{\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32000,\"message\":\"historical state db27860d9f5e722c1785406c7e431fd0f26c84ce9eb7d68d788961f1ff6c90d3 is not available\"}}\n"
+}

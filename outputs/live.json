@@ -1,0 +1,459 @@
+{
+  "mode": "live",
+  "warnings": [
+    "No verified end-to-end sUSDe execution. Live allocation unavailable."
+  ],
+  "observations": {
+    "conversion": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "USDe wei / share",
+      "value": 1264008366771459189,
+      "method": "convertToAssets(uint256)",
+      "args": [
+        1000000000000000000
+      ]
+    },
+    "cooldown": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "seconds",
+      "value": 0,
+      "method": "cooldownDuration()",
+      "args": []
+    },
+    "underlying": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "address",
+      "value": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "method": "asset()",
+      "args": []
+    },
+    "coin0": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x02950460E2b9529D0E00284A5fA2d7bDF3fA4d72",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "address",
+      "value": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "method": "coins(uint256)",
+      "args": [
+        0
+      ]
+    },
+    "coin1": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x02950460E2b9529D0E00284A5fA2d7bDF3fA4d72",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "address",
+      "value": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "method": "coins(uint256)",
+      "args": [
+        1
+      ]
+    },
+    "dy10000": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x02950460E2b9529D0E00284A5fA2d7bDF3fA4d72",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "USDC micro / 10000 USDe",
+      "value": 9999490896,
+      "method": "get_dy(int128,int128,uint256)",
+      "args": [
+        0,
+        1,
+        10000000000000000000000
+      ]
+    },
+    "dy500000": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x02950460E2b9529D0E00284A5fA2d7bDF3fA4d72",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "USDC micro / 500000 USDe",
+      "value": 244423117733,
+      "method": "get_dy(int128,int128,uint256)",
+      "args": [
+        0,
+        1,
+        500000000000000000000000
+      ]
+    },
+    "dy1000000": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x02950460E2b9529D0E00284A5fA2d7bDF3fA4d72",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "USDC micro / 1000000 USDe",
+      "value": 244485776915,
+      "method": "get_dy(int128,int128,uint256)",
+      "args": [
+        0,
+        1,
+        1000000000000000000000000
+      ]
+    },
+    "dy5000000": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x02950460E2b9529D0E00284A5fA2d7bDF3fA4d72",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "USDC micro / 5000000 USDe",
+      "value": 244469952067,
+      "method": "get_dy(int128,int128,uint256)",
+      "args": [
+        0,
+        1,
+        5000000000000000000000000
+      ]
+    },
+    "base": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x54586bE62E3c3580375aE3723C145253060Ca0C2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "units per USD",
+      "value": 100000000,
+      "method": "BASE_CURRENCY_UNIT()",
+      "args": []
+    },
+    "label": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "text",
+      "value": "sUSDe Stablecoins",
+      "method": "getEModeCategoryLabel(uint8)",
+      "args": [
+        2
+      ]
+    },
+    "emode": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "LTV LT bonus factor bp",
+      "value": [
+        9000,
+        9200,
+        10400
+      ],
+      "method": "getEModeCategoryCollateralConfig(uint8)",
+      "args": [
+        2
+      ]
+    },
+    "Collateral": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "reserve bitmap",
+      "value": 5368709120,
+      "method": "getEModeCategoryCollateralBitmap(uint8)",
+      "args": [
+        2
+      ]
+    },
+    "Borrowable": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "reserve bitmap",
+      "value": 264,
+      "method": "getEModeCategoryBorrowableBitmap(uint8)",
+      "args": [
+        2
+      ]
+    },
+    "Ltvzero": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "reserve bitmap",
+      "value": 0,
+      "method": "getEModeCategoryLtvzeroBitmap(uint8)",
+      "args": [
+        2
+      ]
+    },
+    "sharePrice": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x54586bE62E3c3580375aE3723C145253060Ca0C2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "oracle base units",
+      "value": 126254207,
+      "method": "getAssetPrice(address)",
+      "args": [
+        "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+      ]
+    },
+    "shareSource": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x54586bE62E3c3580375aE3723C145253060Ca0C2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "address",
+      "value": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
+      "method": "getSourceOfAsset(address)",
+      "args": [
+        "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+      ]
+    },
+    "share": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "Aave ReserveDataLegacy raw",
+      "value": [
+        7237005577332262213973186568752002873154406925642721312074240753356260507648,
+        1000010470449301512053944276,
+        0,
+        1000000000000000000000000000,
+        0,
+        0,
+        1797508019,
+        32,
+        "0x4579a27af00a62c0eb156349f31b345c08386419",
+        "0x102633152313c81cd80419b6ecf66d14ad68949a",
+        "0xeffde9bfa8ec77c14c364055a200746d6e12bed6",
+        "0x9ec6f08190dea04a54f8afc53db96134e5e3fdfb",
+        0,
+        0,
+        0
+      ],
+      "method": "getReserveData(address)",
+      "args": [
+        "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+      ]
+    },
+    "debtPrice": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x54586bE62E3c3580375aE3723C145253060Ca0C2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "oracle base units",
+      "value": 99981187,
+      "method": "getAssetPrice(address)",
+      "args": [
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+      ]
+    },
+    "debtSource": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x54586bE62E3c3580375aE3723C145253060Ca0C2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "address",
+      "value": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "method": "getSourceOfAsset(address)",
+      "args": [
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+      ]
+    },
+    "debt": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "Aave ReserveDataLegacy raw",
+      "value": [
+        7237005577332262213973186574461391166225739200825109406454957608669919313920,
+        1197542131263111175115099196,
+        33248324361604366068549608,
+        1264241739713876822880746253,
+        44290592003867080095520652,
+        0,
+        1797515903,
+        3,
+        "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c",
+        "0x102633152313c81cd80419b6ecf66d14ad68949a",
+        "0x72e95b8931767c79ba4eee721354d6e99a61d004",
+        "0x9ec6f08190dea04a54f8afc53db96134e5e3fdfb",
+        7714851721,
+        0,
+        0
+      ],
+      "method": "getReserveData(address)",
+      "args": [
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+      ]
+    },
+    "USDePrice": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x54586bE62E3c3580375aE3723C145253060Ca0C2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "oracle base units",
+      "value": 99883997,
+      "method": "getAssetPrice(address)",
+      "args": [
+        "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3"
+      ]
+    },
+    "USDeSource": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x54586bE62E3c3580375aE3723C145253060Ca0C2",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "address",
+      "value": "0xc26d4a1c46d884cff6de9800b6ae7a8cf48b4ff8",
+      "method": "getSourceOfAsset(address)",
+      "args": [
+        "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3"
+      ]
+    },
+    "shareDescription": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x42bc86f2f08419280a99d8fbea4672e7c30a86ec",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "text",
+      "value": "Capped sUSDe / USDT / USD",
+      "method": "description()",
+      "args": []
+    },
+    "debtDescription": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x3f73f03aa83b2a48ed27e964ed0fdb590332095b",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "text",
+      "value": "Capped USDC / USD",
+      "method": "description()",
+      "args": []
+    },
+    "USDeDescription": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0xc26d4a1c46d884cff6de9800b6ae7a8cf48b4ff8",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "text",
+      "value": "Capped USDT/USD",
+      "method": "description()",
+      "args": []
+    },
+    "supplied": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x4579a27af00a62c0eb156349f31b345c08386419",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "aToken wei",
+      "value": 214831255046600253593055137,
+      "method": "totalSupply()",
+      "args": []
+    },
+    "borrowed": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0x72e95b8931767c79ba4eee721354d6e99a61d004",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "variable debt micro USDC",
+      "value": 2370529435306159,
+      "method": "totalSupply()",
+      "args": []
+    },
+    "available": {
+      "chain": 1,
+      "block": 26650526,
+      "timestamp": "2026-12-17T14:01:47+00:00",
+      "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "url": "https://ethereum-rpc.publicnode.com",
+      "units": "micro USDC",
+      "value": 471539109786825,
+      "method": "balanceOf(address)",
+      "args": [
+        "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c"
+      ]
+    }
+  },
+  "quote": {
+    "venue": "0x02950460E2b9529D0E00284A5fA2d7bDF3fA4d72",
+    "leg": "USDe to USDC only, indicative",
+    "points": {
+      "10000": "9999.490896",
+      "500000": "244423.117733",
+      "1000000": "244485.776915",
+      "5000000": "244469.952067"
+    }
+  },
+  "feasibility": "reject on capacity",
+  "retrieved": "2026-12-17T14:02:00.431084+00:00",
+  "asof": "2026-12-17T14:01:47+00:00",
+  "block": 26650526,
+  "chain": 1,
+  "share": {
+    "ltv_bp": 0,
+    "lt_bp": 7500,
+    "bonus_factor_bp": 10850,
+    "decimals": 18,
+    "active": true,
+    "frozen": false,
+    "borrow": false,
+    "paused": false,
+    "borrow_cap": 0,
+    "supply_cap": 215000000
+  },
+  "debt": {
+    "ltv_bp": 0,
+    "lt_bp": 7800,
+    "bonus_factor_bp": 10450,
+    "decimals": 6,
+    "active": true,
+    "frozen": false,
+    "borrow": true,
+    "paused": false,
+    "borrow_cap": 2750000000,
+    "supply_cap": 5000000000
+  },
+  "pair_enabled": true,
+  "screen": {
+    "shares_needed": "3960264.072626110589724744776",
+    "share_room": "168744.953399746406944863",
+    "borrow_room": "379470564.693841",
+    "USDC_cash": "471539109.786825"
+  }
+}

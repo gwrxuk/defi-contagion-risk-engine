@@ -1,0 +1,20 @@
+{
+  "mode": "fixture",
+  "source": "Synthetic USD scenario, no market observations or holdings",
+  "asof": "2026-12-17T00:00:00Z",
+  "positions": [
+    {
+      "name": "A",
+      "gross": 2000000,
+      "debt": 1680000,
+      "lt": "0.90"
+    },
+    {
+      "name": "B",
+      "gross": 3000000,
+      "debt": 2320000,
+      "lt": "0.90"
+    }
+  ],
+  "cash": 450000
+}

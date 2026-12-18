@@ -1,0 +1,3 @@
+Verified ABI inputs and decoded outputs for 255 multicalls
+...................                                                      [100%]
+19 passed in 11.46s

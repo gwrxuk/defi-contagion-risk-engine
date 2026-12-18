@@ -1,0 +1,9 @@
+.venv/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.env
+.cache/
+
+.DS_Store
+/defi-contagion-risk-engine*.zip
