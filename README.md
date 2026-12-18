@@ -1,112 +1,116 @@
-# When Diversification Fails
+# DeFi Contagion Risk Engine
 
-**Cross-protocol risk analysis and historical stress replay for leveraged DeFi portfolios.**
+This Python project traces shared price feeds across Ethereum lending markets and estimates how much a portfolio could raise by selling collateral through shared liquidity pools.
 
-A Python research framework for studying shared oracle dependencies, collateral impairment, exit liquidity, liquidation risk and transaction costs across Ethereum lending markets.
+At [Ethereum block 26,653,421](https://etherscan.io/block/26653421), Compound III and one Morpho Blue WETH/USDC market used the **same Chainlink ETH/USD feed**. If both loans start at 75% loan-to-value (LTV) and USDC holds steady, a 15% drop in the feed makes both eligible for liquidation.
 
-## Research motivation
+The same two accounts could also compete for exit liquidity. At that block, adding two separate 100 WETH quotes overstated combined proceeds by **2,481.90 USDC** in Uniswap V3’s 0.05% pool and **219.28 USDC** in its 0.30% pool.
 
-Positions on different lending protocols are not necessarily independent. They may rely on the same collateral valuation mechanism, compete for the same exit liquidity and depend on the same blockchain for execution.
+[Read the findings](outputs/discovery/report.md) · [Inspect the dependency graph](outputs/discovery/graph.json) · [Reproduce the study](discovery/README.md)
 
-This project investigates how these dependencies affect portfolio losses, position sizing and deleveraging decisions.
+## Two USDC loans backed by WETH
 
-## Key findings
+[Compound III](https://etherscan.io/address/0xc3d688b66703497daa19211eedff47f25384cdc3#readProxyContract) used a WETH price feed that matched the address returned by `BASE_FEED_1()` on the [Morpho adapter](https://etherscan.io/address/0x0f948cba8231db7898ef36a4212581ad7b1b4580#readContract). Both paths lead to the [Chainlink ETH/USD shared SVR secondary proxy](https://etherscan.io/address/0xc0053f3fbccd593758258334dfce24c2a9a673ad#readContract). The markets value USDC differently, so their final collateral-to-debt prices can still differ.
 
-### Identical feeds and shared exit pools
+| WETH collateral, USDC debt | Compound III | Selected Morpho Blue market |
+|---|---:|---:|
+| USDC valuation at the snapshot | $0.99980645 | $1 assumed |
+| Liquidation threshold | 88% | 86% |
+| ETH decline to the liquidation boundary from 75% LTV | 14.77% | 12.79% |
 
-At [Ethereum block 26,653,421](https://etherscan.io/block/26653421), Compound III and a Morpho Blue WETH/USDC market read the same [Chainlink ETH/USD secondary proxy](https://etherscan.io/address/0xc0053f3fbccd593758258334dfce24c2a9a673ad#readContract). Pricing two hypothetical 100 WETH exits separately overstated joint proceeds by 2,481.90 USDC in the Uniswap V3 0.05% pool and 219.28 USDC in the 0.30% pool. Shared exposure depends on route choice. These are contract quotes before gas.
+### What a 15% decline would cost
 
-[Read the cross-protocol study](outputs/discovery/report.md) · [Inspect the dependency graph](outputs/discovery/graph.json) · [Reproduce the experiment](discovery/README.md)
+Take two hypothetical loans, each backed by 100 WETH at 75% LTV. At the shared feed’s ETH/USD price of $1,430.71, combined collateral is worth about $286,142 and equity is about $71,536. For this example, assume USDC stays at par and the borrower cannot repay before both the market price and the feed drop 15%.
 
-### Shared oracle dependencies
+**The two positions lose about $42,921, or 60% of equity**, before penalties and trading costs. LTV rises to `75% / 0.85 = 88.24%` on both loans. A single feed update could make both loans eligible for liquidation. The ETH price decline causes that loss even if neither loan is liquidated.
 
-A block-pinned comparison at Ethereum [block 26,653,421](https://etherscan.io/block/26653421) identified a common pricing dependency in two sUSDe-backed USDC lending markets.
+If the desk wants LTV at or below 80% after that shock, each loan must start at or below `80% × 0.85 = 68%`. At the opening price, that requires repaying about **10,015 USDC per loan** (20,030 USDC total) before the shock. If repayments must be sequential, prioritize Morpho because it has less headroom. Allow a further buffer for interest.
 
-| | Aave V3 | Selected Morpho Blue market |
-|---|---|---|
-| Collateral | sUSDe | sUSDe |
-| Debt | USDC | USDC |
-| Pricing dependency | Ethena vault conversion rate | Ethena vault conversion rate |
-| External reference | USDT/USD and USDC/USD | No external feeds configured |
-| Liquidation threshold | 92% in relevant e-mode | 91.5% LLTV |
-| Direct secondary-market pricing | No | No |
+The [full report](outputs/discovery/report.md) applies the same shock to $1 million of collateral and $750,000 of debt. The percentage loss is unchanged. Dollar losses scale with exposure, while pool price impact varies with trade size.
 
-Contracts: [Aave sUSDe oracle](https://etherscan.io/address/0x42bc86f2f08419280a99d8fbEa4672e7c30a86ec#readContract), [Morpho oracle](https://etherscan.io/address/0x873CD44b860DEDFe139f93e12A4AcCa0926Ffb87#readContract), [shared Ethena vault](https://etherscan.io/address/0x9D39A5DE30e57443BfF2A8307A4256c8797A3497).
+### How much could the released collateral sell for?
 
-Different oracle contracts do not necessarily provide independent pricing exposure. If USDe trades below parity while the vault conversion rate and other oracle inputs remain unchanged, reported collateralization may remain healthy even as executable equity deteriorates. The Morpho finding applies only to the selected isolated market.
+The quotes below use the original block’s liquidity and prices, before the hypothetical shock. They assume the borrower has already released all 200 WETH. Adding two standalone quotes counts the same pool depth twice. The table shows gross USDC sale proceeds before gas. It does not deduct the cash needed to repay debt and release the collateral.
 
-For an illustrative 5x leveraged position with $5 million in collateral and $4 million in USDC debt:
-
-| Executable collateral impairment | Economic equity loss before additional costs |
-|---:|---:|
-| 5% | $250,000 (25%) |
-| 10% | $500,000 (50%) |
-| 20% | $1,000,000 (100%) |
-
-These are hypothetical static stress calculations, not observed losses or forecasts. They assume unchanged debt value and exclude financing, liquidation and additional execution costs. The December 2026 oracle comparison has its own [block-pinned evidence](discovery/raw/), separate from the October 2025 frozen replay.
-
-### Historical stress replay: October 10–11, 2025
-
-The replay uses archived Ethereum states, reconstructed Curve exit routes and hypothetical leveraged accounts on Aave V3 and Morpho Blue. September 26 and October 3 serve as control periods.
-
-Ethereum base fees rose from 1.77 to 465.91 gwei within 30 minutes. For a hypothetical portfolio with approximately $240,346 gross exposure and $48,069 deployed equity, the modeled results were:
-
-| Period | Modeled loss | Gas component | Exit time |
+| Uniswap V3 pool | Two standalone quotes | Combined quote | Proceeds overstated by |
 |---|---:|---:|---:|
-| September 26 | $928 | $29 | 120 min |
-| October 3 | $320 | $36 | 120 min |
-| October 10 | $4,075 | $3,572 | 135 min |
+| 0.05% | 283,823.96 | 281,342.06 | 2,481.90 |
+| 0.30% | 285,834.05 | 285,614.77 | 219.28 |
 
-Gas accounted for approximately 88% of the modeled event loss, equivalent to a total loss of 8.5% of deployed equity. The portfolio remained above its modeled liquidation thresholds. This result is conditional on portfolio size, transaction gas assumptions and execution policy; it does not establish that gas is the dominant risk for larger portfolios or other events.
+Of 41 allocations tested in 5 WETH steps, the best quoted split allocated 20 WETH through the 0.05% pool and 180 through the 0.30% pool. The combined quote was 285,672.54 USDC, just **57.77 USDC more** than the better single pool. Extra routing costs above that amount would erase the gain.
 
-Shared exit routes were present, but duplicated liquidity overstated opening proceeds by only $14.45 in this experiment. Joint optimization did not materially outperform liquidation-urgency-first. These results provide limited support for the original shared-liquidity hypothesis rather than a general proof of optimizer superiority.
+The quotes include pool fees and price impact. They describe possible routes and exclude changes in liquidity between orders. The study does not establish which route any borrower used.
 
-## Features
+### Other dependencies
 
-- Block-pinned, read-only Ethereum data collection and historical replay.
-- Portfolio exposure aggregation and shared-dependency analysis.
-- Oracle and executable collateral valuation, carry and leverage stress tests.
-- Constrained unwind simulation with shared liquidity consumption.
-- Comparison of exit policies, gas ceilings, exposure limits and exit duration.
-- Interactive Streamlit dashboard and machine-readable reports.
-- Decimal-based financial calculations, archived evidence and automated tests.
+| Collateral against USDC | Markets examined | Shared input |
+|---|---|---|
+| WBTC | Aave V3, Compound III and one Morpho Blue market | WBTC/BTC feed. The BTC/USD paths differ. |
+| wstETH | Compound III and one Morpho Blue market | ETH/USD feed. Staking conversions also affect valuation. |
+| sUSDe | Aave V3 and one Morpho Blue market | Ethena vault conversion rate. The collateral paths use different oracle contracts. |
 
-## Quick start
+The study covers Aave V3, Compound V2 and III, and Morpho Blue, with 36 market entries and 32 cross-protocol comparisons. Compound V2 had paused USDC borrowing, so its listings are excluded from the comparisons. Of 26 Morpho candidates, 20 exposed a recognized pricing input and 15 passed the additional debt and price checks. Six unresolved or nonstandard markets remain visible in the graph. A missing input leaves the dependency unknown.
 
-Python 3.12 is required. From the repository root, run the frozen historical replay without network access:
+## Historical replay of the October 2025 sell-off
+
+A separate experiment replays two hypothetical sUSDe positions on Aave V3 and Morpho Blue using archived Ethereum data and Curve quotes. The event portfolio had 48,069 USDC of deployed equity and another 30,000 USDC available for repayments.
+
+| Window starting at 21:00 UTC | Modeled loss (USDC) | Of which gas (USDC) | Time to exit |
+|---|---:|---:|---:|
+| Sep 26, 2025 | 928.03 | 28.93 | 120 min |
+| Oct 3, 2025 | 319.60 | 36.15 | 120 min |
+| Oct 10, 2025 | 4,074.51 | 3,571.52 | 135 min |
+
+The sampled Ethereum base fee rose from 1.77 to 465.91 gwei in 30 minutes. Gas accounted for 88% of the modeled event loss. Total loss was **8.48% of deployed equity**, or 5.22% including reserves. At the opening block, pricing the two exits independently overstated proceeds by only 14.45 USDC. The joint policy and the policy that repaid the account closest to liquidation first had the same modeled loss.
+
+Historical base fees are observed. Gas units, account balances, timing and fills are simulated. Eight sale lots on a 15-minute schedule impose a two-hour minimum. The replay uses 63 snapshots across three windows. It cannot capture every transaction or how other traders would have responded to the simulated sales.
+
+[Replay report](outputs/replay/report.md) · [Method and limitations](outputs/replay/method.md) · [Results](outputs/replay/results.json) · [Archive checksums](historical/sha256.json)
+
+## Run the studies offline
+
+From the repository root, use Python 3.12. The three commands below use the standard library and bundled evidence. No wallet, API key or network connection is required.
 
 ```bash
-./replay.sh
+python3.12 -m discovery.analyze  # Rebuild the discovery report and graph
+sh replay.sh                   # Rebuild the historical results
+sh demo.sh                     # Regenerate the synthetic sUSDe scenarios
 ```
 
-For the dashboard, tests and optional Web3 audit:
+These commands rewrite generated files under `outputs/`. The first two check their respective evidence archives. The synthetic demo uses two illustrative Aave-style accounts sharing a single exit route.
+
+## Dashboard, tests and verification
+
+Install the optional dependencies with network access. The lock file records a macOS arm64 environment. If it is incompatible with your platform, use `python -m pip install -e '.[dev,live]'` in a fresh Python 3.12 environment.
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.lock -e '.[dev,live]'
+python -m pip install -r requirements.lock -e '.[dev,live]'
+python -m discovery.verify
 python historical/verify.py
-pytest -q
+python -m pytest -q
 streamlit run app.py --server.address 127.0.0.1 --browser.gatherUsageStats false
 ```
 
-Open the local URL printed by Streamlit. The dashboard starts on Historical Replay. Change the Friday selection to compare event and control periods, inspect decision and fill blocks in the orders tab, and examine incomplete exits under different gas ceilings in the sizing tab.
+The dashboard opens on the sUSDe replay. Select a Friday to compare windows, or switch to synthetic inputs or a saved snapshot. The WETH study is available in the [discovery report](outputs/discovery/report.md).
 
-The lock file records a Python 3.12 macOS arm64 environment. On other platforms, use the pinned direct dependencies in `pyproject.toml` if the lock is incompatible.
+[Recorded test run](outputs/discovery/tests.txt) · [Discovery evidence and verification](discovery/README.md) · [Historical validation](outputs/replay/tests.txt)
 
-## Reproduce the research
+<details>
+<summary>Optional network reads and archive collection</summary>
 
-The frozen study contains 63 historical snapshots, 350 archived files, 255 ABI-verified multicalls and six validated historical swaps. The original reported run passed 19 automated tests. The replay checks the archive and regenerates numerical results.
+With the virtual environment active, repeat selected discovery calls or fetch a new read-only Ethereum snapshot.
 
-- [Quantitative report](outputs/replay/report.md)
-- [Methodology and sources](outputs/replay/method.md)
-- [Machine-readable results](outputs/replay/results.json)
-- [Archive SHA-256 manifest](historical/sha256.json)
-- [Recorded test output](outputs/replay/tests.txt)
+```bash
+python -m discovery.recheck
+ETH_RPC_URL=https://ethereum-rpc.publicnode.com \
+  python -m defi_risk.cli snapshot --mode live --out outputs/latest.json
+```
 
-### Collect historical data again (optional)
+The dashboard reads `outputs/live.json`. Saving to `outputs/latest.json` preserves that snapshot. A single Curve quote cannot establish what the entire pledged portfolio could realize. The live analysis reports missing evidence when a valuation is unavailable.
 
-Use a separate working copy to preserve the frozen evidence. Move `historical/raw` aside and create an empty directory at that path before collecting. With the virtual environment active, run:
+To collect historical data again, use a separate working copy. Move `historical/raw` aside in that copy and create an empty directory at the same path. From the repository root, run the following commands in order.
 
 ```bash
 python historical/probe.py
@@ -119,64 +123,10 @@ python historical/swaps.py
 python historical/verify.py
 ```
 
-Public archive RPC availability varies. Missing calls may require retries. Calls are cached by block and stage. ABI verification requires the complete panel. The original SHA manifest intentionally rejects changed response bytes; compare decoded observations before establishing a new manifest. Historical Morpho market state is queried directly by market ID.
+Archive access and rate limits vary. Calls are cached by block and stage. The original manifest checks exact response bytes, which can change with the provider. Compare decoded observations before creating a new manifest.
 
-### Synthetic scenarios and current snapshots
+</details>
 
-The separate synthetic engine uses two hypothetical Aave-style accounts sharing an sUSDe exit route. Run it offline with:
+---
 
-```bash
-./demo.sh
-```
-
-To regenerate fixture-based results manually:
-
-```bash
-python -m defi_risk.cli snapshot --mode fixture --out outputs/snapshot.json
-python -m defi_risk.cli stress --snapshot outputs/snapshot.json --out outputs/
-```
-
-Optional read-only network mode:
-
-```bash
-ETH_RPC_URL=https://ethereum-rpc.publicnode.com \
-  python -m defi_risk.cli snapshot --mode live --out outputs/latest.json
-```
-
-A single live Curve quote is insufficient to value an entire pledged portfolio. The live stress path reports unavailable results when evidence is insufficient; it does not substitute synthetic fixtures for missing observations. The saved dashboard snapshot is `outputs/live.json`.
-
-No wallet, private key or transaction signing is required.
-
-## Methodology and limitations
-
-The research separates three types of evidence:
-
-- **Observed:** archived contract states, oracle outputs, swaps, liquidation records and Ethereum base fees.
-- **Reconstructed:** historical executable quotes and protocol accounting derived from archived states.
-- **Counterfactual:** hypothetical portfolios, transaction timing, gas units, execution policies and resulting P&L.
-
-The historical replay uses 15-minute sampling and persistent modeled liquidity consumption. It does not reconstruct every intervening transaction or simulate strategic responses by arbitrageurs. Two control periods are insufficient for statistical generalization. Block-pinned observations align observation times but do not guarantee equal freshness of underlying feeds.
-
-The synthetic engine uses specified shocks and simplified execution and liquidation mechanics, not a calibrated probability model. The historical and synthetic studies are separate experiments. Neither establishes a universally safe allocation or guarantees executable fills. Incomplete exits retain marked residual positions and may exclude future execution costs.
-
-An internal executable health factor is a proposed monitoring metric, not a protocol liquidation rule. Any use in portfolio management requires independent validation of market configuration, feed freshness, redemption access, account permissions, borrowing capacity and executable routes.
-
-## Repository layout
-
-```text
-src/defi_risk/   Risk engine, adapters and CLI
-discovery/       Cross-protocol oracle and exit pool investigation
-historical/      Archive collection, verification and replay
-fixtures/        Offline scenario inputs and saved observations
-outputs/         Research reports and numerical results
-tests/           Automated tests
-app.py           Streamlit dashboard
-demo.sh          Synthetic scenario runner
-replay.sh        Historical replay runner
-```
-
-## Author
-
-Jung-Hua Liu — [GitHub](https://github.com/gwrxuk)
-
-Research and educational software. Not investment advice or a production trading system.
+[Jung-Hua Liu](https://github.com/gwrxuk) · Read-only research software. Portfolio positions and risk limits are illustrative. No trades are executed.
